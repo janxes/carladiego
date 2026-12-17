@@ -1,0 +1,4010 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diego &amp; Carla — Boda en Riba-roja de Túria, València</title>
+  <meta name="description" content="Invitación editorial de boda de Diego y Carla. Sábado, 16 de octubre de 2027 en Masía del Túria, Riba-roja de Túria, València." />
+  <meta property="og:title" content="Diego &amp; Carla — Boda en Riba-roja de Túria, València" />
+  <meta property="og:description" content="Invitación editorial de boda de Diego y Carla. Sábado, 16 de octubre de 2027 en Masía del Túria, Riba-roja de Túria, València." />
+  <meta name="keywords" content="boda, invitación, Riba-roja de Túria, Ribarroja del Turia, València, preboda, confirmación" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --ink: #47403C;
+      --ink-strong: #231F1D;
+      --ink-muted: rgba(71, 64, 60, 0.42);
+      --line: rgba(71, 64, 60, 0.16);
+      --line-strong: rgba(71, 64, 60, 0.28);
+      --font-serif: 'EB Garamond', Georgia, 'Times New Roman', serif;
+      --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+      --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-serif);
+      font-size: 20px;
+      line-height: 24px;
+      letter-spacing: -0.01em;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      overflow-y: scroll;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    a, button {
+      color: inherit;
+      font-family: inherit;
+      text-decoration: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    /* Portrait safe-framing so heads/eyes never crop */
+    .is-portrait-safe {
+      object-position: center 20% !important;
+    }
+
+    /* =====================================================================
+       FIXED INTRO CURTAIN, EARTHY LETTERPRESS CARD, STACKED WORDMARK & HAND-DRAWN MOTIFS
+       ===================================================================== */
+    #introCurtain {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      background: radial-gradient(ellipse at 50% 40%, #483325 0%, #3E2B1E 56%, #332218 100%);
+      color: #EFE6D5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 20px 46px;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    #introCurtain::before {
+      content: '';
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(239, 230, 213, 0.12);
+      pointer-events: none;
+    }
+
+    #introCurtain.settled,
+    body.thumb-mode #introCurtain,
+    body.chapter-alt #introCurtain {
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
+
+    .welcome-card-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      max-width: 560px;
+      width: 100%;
+      pointer-events: none;
+    }
+
+    #heroWordmark {
+      position: relative;
+      width: 100%;
+      color: #EFE6D5;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate3d(0, 12px, 0);
+      transition: opacity 0.9s var(--ease-out-expo), transform 0.9s var(--ease-out-expo);
+    }
+
+    #heroWordmark.revealed {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    #heroWordmark.scrubbing {
+      transition: none !important;
+    }
+
+    .welcome-top-crest {
+      width: 34px;
+      height: 22px;
+      margin: 0 auto 10px;
+      color: rgba(239, 230, 213, 0.72);
+    }
+
+    .welcome-top-crest svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .welcome-names {
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      font-weight: 400;
+      color: #EFE6D5;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      line-height: 0.92;
+      font-size: clamp(36px, 5.8vh, 64px);
+    }
+
+    .welcome-names-line {
+      display: block;
+    }
+
+    .welcome-amp {
+      display: block;
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: clamp(24px, 3.4vh, 38px);
+      line-height: 1.08;
+      margin: 3px 0 4px;
+      color: rgba(239, 230, 213, 0.9);
+    }
+
+    #introBioBox {
+      margin-top: clamp(16px, 2.8vh, 28px);
+      width: 420px;
+      max-width: calc(100vw - 44px);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(10px, 1.8vh, 16px);
+      color: #EFE6D5;
+      pointer-events: none;
+    }
+
+    #introBioText {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(15px, 2.1vh, 18px);
+      line-height: 1.38;
+      letter-spacing: 0.01em;
+      font-weight: 400;
+      color: rgba(239, 230, 213, 0.92);
+    }
+
+    #introBioText .char-reveal {
+      display: inline-block;
+      opacity: 0;
+      transform: translate3d(0, 4px, 0);
+      transition: opacity 0.42s ease, transform 0.48s var(--ease-silk);
+    }
+
+    #introBioText .char-reveal.on {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .welcome-details {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(7px, 1.3vh, 12px);
+      opacity: 0;
+      transform: translate3d(0, 8px, 0);
+      transition: opacity 0.9s var(--ease-silk) 0.55s, transform 0.9s var(--ease-silk) 0.55s;
+    }
+
+    #introCurtain.loaded .welcome-details {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .welcome-date-block,
+    .welcome-venue-block {
+      font-size: clamp(14px, 1.95vh, 17px);
+      line-height: 1.35;
+      letter-spacing: 0.02em;
+      color: #EFE6D5;
+    }
+
+    .welcome-date-block em,
+    .welcome-venue-block em {
+      font-style: italic;
+      color: rgba(239, 230, 213, 0.86);
+    }
+
+    .welcome-venue-sub {
+      display: block;
+      font-size: clamp(12px, 1.55vh, 14px);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: rgba(239, 230, 213, 0.68);
+      margin-top: 2px;
+    }
+
+    .welcome-reception {
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      font-style: italic;
+      font-size: clamp(17px, 2.2vh, 21px);
+      line-height: 1.2;
+      color: rgba(239, 230, 213, 0.88);
+      margin-top: 2px;
+    }
+
+    .welcome-motifs {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(16px, 2.6vw, 28px);
+      margin-top: 4px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(239, 230, 213, 0.16);
+      color: rgba(239, 230, 213, 0.86);
+    }
+
+    .welcome-motif {
+      width: clamp(32px, 4.4vh, 42px);
+      height: clamp(32px, 4.4vh, 42px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .welcome-motif svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    #introSigWrap {
+      width: clamp(112px, 16vh, 144px);
+      height: clamp(34px, 4.8vh, 44px);
+      color: rgba(239, 230, 213, 0.9);
+      margin-top: 2px;
+    }
+
+    #introSigWrap svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    #introHint {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 11px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: rgba(239, 230, 213, 0.62);
+      opacity: 0;
+      transition: opacity 0.8s ease 1.8s;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    #introCurtain.loaded #introHint {
+      opacity: 1;
+    }
+
+    /* =====================================================================
+       FIXED COMPACT HEADER & TOP-RIGHT SIGNATURE
+       ===================================================================== */
+    #siteHeader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 64px;
+      padding: 0 20px;
+      z-index: 8500;
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 20px;
+      align-items: start;
+      visibility: hidden;
+      opacity: 0;
+      transform: translate3d(0, -6px, 0);
+      transition: opacity 0.45s var(--ease-silk), transform 0.45s var(--ease-silk), visibility 0.45s ease;
+    }
+
+    body.chapter-alt #siteHeader {
+      visibility: visible;
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    body:not(.chapter-alt) #siteHeader,
+    body:not(.chapter-alt) #siteHeader * {
+      pointer-events: none !important;
+    }
+
+    .header-logo {
+      grid-column: 5 / span 4;
+      justify-self: center;
+      margin-top: 15px;
+      width: 218px;
+      height: 30px;
+      color: var(--ink-strong);
+      pointer-events: auto;
+      cursor: pointer;
+    }
+
+    .header-logo svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .header-actions {
+      grid-column: 9 / span 2;
+      justify-self: end;
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      pointer-events: auto;
+      align-items: flex-end;
+    }
+
+    .header-link {
+      font-size: 12px;
+      line-height: 10px;
+      letter-spacing: -0.2px;
+      padding: 2px 0;
+      white-space: nowrap;
+      transition: opacity 0.25s ease;
+    }
+
+    .header-link:hover {
+      opacity: 0.55;
+    }
+
+    .header-sig {
+      grid-column: 12 / span 1;
+      justify-self: end;
+      width: 96px;
+      height: 40px;
+      margin-top: 14px;
+      color: var(--ink);
+      pointer-events: auto;
+      cursor: pointer;
+    }
+
+    .header-sig svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* =====================================================================
+       TOP-LEFT 2x2 EXPANDING ARCHITECTURAL NAVIGATION MATRIX
+       ===================================================================== */
+    #navMatrix {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      z-index: 9000;
+      width: 148px;
+      height: 44px;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      overflow: hidden;
+      visibility: hidden;
+      opacity: 0;
+      transform: translate3d(0, -6px, 0);
+      pointer-events: none;
+      transition:
+        width 0.45s var(--ease-out-expo),
+        height 0.45s var(--ease-out-expo),
+        opacity 0.45s var(--ease-silk),
+        transform 0.45s var(--ease-silk),
+        visibility 0.45s ease,
+        background-color 0.3s ease;
+    }
+
+    body.chapter-alt #navMatrix {
+      visibility: visible;
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      pointer-events: auto;
+    }
+
+    #navMatrix:hover,
+    #navMatrix.open {
+      width: 268px;
+      height: 248px;
+      background: rgba(255, 255, 255, 0.96);
+    }
+
+    .nav-row {
+      display: flex;
+      flex-direction: row;
+      width: 100%;
+      min-height: 0;
+      transition: flex 0.42s var(--ease-out-expo) 0.04s;
+    }
+
+    .nav-row + .nav-row {
+      border-top: 1px solid var(--line);
+    }
+
+    .nav-cell {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-start;
+      padding: 6px 10px;
+      min-width: 0;
+      overflow: hidden;
+      transition: flex 0.42s var(--ease-out-expo) 0.04s, background-color 0.25s ease;
+    }
+
+    .nav-cell + .nav-cell {
+      border-left: 1px solid var(--line);
+    }
+
+    .nav-cell span {
+      font-size: 12px;
+      line-height: 14px;
+      letter-spacing: -0.2px;
+      white-space: nowrap;
+      color: var(--ink);
+      opacity: 0;
+      transition: opacity 0.28s ease;
+    }
+
+    .nav-cell.active span {
+      opacity: 1;
+    }
+
+    #navMatrix[data-active="studio"] .nav-row-top { flex: 1 1 auto; }
+    #navMatrix[data-active="studio"] .nav-row-bot { flex: 0 0 15px; }
+    #navMatrix[data-active="studio"] .cell-studio { flex: 1 1 auto; }
+    #navMatrix[data-active="studio"] .cell-photo { flex: 0 0 18px; }
+    #navMatrix[data-active="studio"] .cell-editions { flex: 1 1 auto; }
+    #navMatrix[data-active="studio"] .cell-interiors { flex: 0 0 18px; }
+
+    #navMatrix[data-active="photographs"] .nav-row-top { flex: 1 1 auto; }
+    #navMatrix[data-active="photographs"] .nav-row-bot { flex: 0 0 15px; }
+    #navMatrix[data-active="photographs"] .cell-studio { flex: 0 0 18px; }
+    #navMatrix[data-active="photographs"] .cell-photo { flex: 1 1 auto; }
+    #navMatrix[data-active="photographs"] .cell-editions { flex: 0 0 18px; }
+    #navMatrix[data-active="photographs"] .cell-interiors { flex: 1 1 auto; }
+
+    #navMatrix[data-active="editions"] .nav-row-top { flex: 0 0 15px; }
+    #navMatrix[data-active="editions"] .nav-row-bot { flex: 1 1 auto; }
+    #navMatrix[data-active="editions"] .cell-studio { flex: 1 1 auto; }
+    #navMatrix[data-active="editions"] .cell-photo { flex: 0 0 18px; }
+    #navMatrix[data-active="editions"] .cell-editions { flex: 1 1 auto; }
+    #navMatrix[data-active="editions"] .cell-interiors { flex: 0 0 18px; }
+
+    #navMatrix[data-active="interiors"] .nav-row-top { flex: 0 0 15px; }
+    #navMatrix[data-active="interiors"] .nav-row-bot { flex: 1 1 auto; }
+    #navMatrix[data-active="interiors"] .cell-studio { flex: 0 0 18px; }
+    #navMatrix[data-active="interiors"] .cell-photo { flex: 1 1 auto; }
+    #navMatrix[data-active="interiors"] .cell-editions { flex: 0 0 18px; }
+    #navMatrix[data-active="interiors"] .cell-interiors { flex: 1 1 auto; }
+
+    #navMatrix:hover .nav-row,
+    #navMatrix.open .nav-row {
+      flex: 1 1 50% !important;
+    }
+
+    #navMatrix:hover .nav-cell,
+    #navMatrix.open .nav-cell {
+      flex: 1 1 50% !important;
+      padding: 10px 12px;
+    }
+
+    #navMatrix:hover .nav-cell span,
+    #navMatrix.open .nav-cell span {
+      opacity: 0.36;
+    }
+
+    #navMatrix:hover .nav-cell.active span,
+    #navMatrix:hover .nav-cell:hover span,
+    #navMatrix.open .nav-cell.active span {
+      opacity: 1;
+    }
+
+    .nav-cell:hover {
+      background: rgba(71, 64, 60, 0.04);
+    }
+
+    /* =====================================================================
+       OUR STORY FROSTED OVERLAY DRAWER
+       ===================================================================== */
+    #aboutOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 8200;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 20px;
+      padding: 0 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.45s var(--ease-silk);
+    }
+
+    #aboutOverlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .about-center-note {
+      grid-column: 4 / span 5;
+      align-self: center;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      font-size: 20px;
+      line-height: 26px;
+    }
+
+    .about-right-col {
+      grid-column: 10 / span 3;
+      padding-top: 84px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      font-size: 13px;
+      line-height: 17px;
+      letter-spacing: -0.15px;
+    }
+
+    .about-right-col a {
+      display: block;
+      line-height: 17px;
+      text-decoration: underline;
+      text-decoration-thickness: 0.5px;
+      text-underline-offset: 2px;
+      transition: opacity 0.25s ease;
+    }
+
+    .about-right-col a:hover {
+      opacity: 0.55;
+    }
+
+    .about-close-btn {
+      margin-top: 8px;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      text-align: left;
+      transition: color 0.25s ease;
+    }
+
+    .about-close-btn:hover {
+      color: var(--ink);
+    }
+
+    /* =====================================================================
+       CHAPTER TRANSITION CURTAIN & VIEWS
+       ===================================================================== */
+    #chapterStage {
+      transition: opacity 0.38s var(--ease-silk), filter 0.38s var(--ease-silk);
+    }
+
+    #chapterStage.switching {
+      opacity: 0;
+      filter: blur(6px);
+    }
+
+    .chapter-view {
+      display: none;
+    }
+
+    .chapter-view.active {
+      display: block;
+    }
+
+    /* =====================================================================
+       CHAPTER I: INVITATION — 12-COLUMN EDITORIAL MONOGRAPH
+       ===================================================================== */
+    .ed-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 20px;
+      padding: 0 20px;
+      width: 100%;
+      position: relative;
+    }
+
+    .studio-top-spacer {
+      height: 100px;
+    }
+
+    .col-center-4 {
+      grid-column: 5 / span 4;
+    }
+
+    .col-wide-6 {
+      grid-column: 4 / span 6;
+    }
+
+    .col-margin-right {
+      grid-column: 11 / span 2;
+    }
+
+    .col-margin-left {
+      grid-column: 1 / span 2;
+    }
+
+    /* Block 6 Spotlight Editorial Spread (div:nth-of-type(7)) */
+    .spotlight-left-col {
+      grid-column: 1 / span 3;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      align-self: start;
+    }
+
+    .spotlight-right-col {
+      grid-column: 10 / span 3;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-self: start;
+    }
+
+    .spotlight-eyebrow {
+      font-size: 10px;
+      line-height: 13px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .spotlight-quote {
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 25px;
+      line-height: 1.24;
+      letter-spacing: -0.005em;
+      color: var(--ink-strong);
+      padding: 16px 0 18px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .spotlight-ledger {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .spotlight-ledger-row {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 10px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--ink);
+    }
+
+    .spotlight-ledger-time {
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-strong);
+      font-weight: 500;
+    }
+
+    .spotlight-two-col-copy {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 15px;
+      line-height: 21px;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .spotlight-dropcap::first-letter {
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      float: left;
+      font-size: 40px;
+      line-height: 0.82;
+      padding-right: 7px;
+      padding-top: 3px;
+      color: var(--ink-strong);
+    }
+
+    .spotlight-subnote {
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    .spotlight-photo-offset {
+      margin-top: 14px;
+    }
+
+    .figure-frame {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .figure-frame img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      cursor: zoom-in;
+      transition: transform 0.7s var(--ease-out-expo), opacity 0.5s ease;
+    }
+
+    .figure-frame img:hover {
+      transform: scale(1.012);
+    }
+
+    .ratio-3-4 { aspect-ratio: 3 / 4; }
+    .ratio-2-3 { aspect-ratio: 2 / 3; }
+
+    .caption-micro {
+      font-size: 10px;
+      line-height: 12px;
+      letter-spacing: -0.1px;
+      color: var(--ink);
+      opacity: 0.86;
+    }
+
+    /* Asymmetric Pre-Wedding Editorial Collage Grid (Block 4) */
+    .col-collage {
+      grid-column: 2 / span 10;
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    .collage-board {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr 1.85fr 0.85fr;
+      column-gap: 10px;
+      align-items: start;
+      width: 100%;
+    }
+
+    .collage-col-1,
+    .collage-col-2,
+    .collage-col-3,
+    .collage-col-4 {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .collage-col-4 {
+      align-self: center;
+      padding-bottom: 36px;
+    }
+
+    .collage-top-left-pair {
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .collage-top-left-pair .collage-photo {
+      width: 54%;
+      flex-shrink: 0;
+    }
+
+    .collage-photo {
+      display: block;
+      width: 100%;
+      overflow: hidden;
+      background: #F4EFE8;
+    }
+
+    .col-collage.reveal-on-scroll {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+
+    .col-collage .collage-photo {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0);
+      transition:
+        opacity 0.85s var(--ease-silk) calc(var(--stagger, 0) * 120ms),
+        transform 0.95s var(--ease-out-expo) calc(var(--stagger, 0) * 120ms);
+      will-change: opacity, transform;
+    }
+
+    .col-collage.in-view .collage-photo,
+    body.thumb-mode .col-collage .collage-photo {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .collage-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: zoom-in;
+      transition: transform 0.7s var(--ease-out-expo), opacity 0.5s ease;
+    }
+
+    .collage-photo:hover img {
+      transform: scale(1.02);
+    }
+
+    .collage-ratio-1-1 { aspect-ratio: 1 / 1; }
+    .collage-ratio-3-4 { aspect-ratio: 3 / 4; }
+    .collage-ratio-4-3 { aspect-ratio: 4 / 3; }
+    .collage-ratio-4-5 { aspect-ratio: 4 / 5; }
+
+    .collage-note {
+      font-size: 12px;
+      line-height: 15px;
+      letter-spacing: 0.02em;
+      color: var(--ink-strong);
+      font-weight: 400;
+    }
+
+    .collage-heading {
+      padding: 6px 4px 10px;
+      color: var(--ink-strong);
+      user-select: none;
+    }
+
+    .collage-title-script {
+      display: block;
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      font-style: italic;
+      font-size: 27px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+    }
+
+    .collage-title-year {
+      display: block;
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      font-weight: 400;
+      font-size: 46px;
+      line-height: 0.94;
+      letter-spacing: -0.02em;
+      margin-top: 2px;
+    }
+
+    .collage-bottom-pair {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 10px;
+      align-items: start;
+      width: 92%;
+    }
+
+    .collage-bottom-right-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .lead-para {
+      font-size: 20px;
+      line-height: 24px;
+      letter-spacing: -0.2px;
+      text-indent: 118px;
+    }
+
+    .body-para {
+      font-size: 20px;
+      line-height: 24px;
+      letter-spacing: -0.2px;
+    }
+
+    .body-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .margin-note {
+      font-size: 12px;
+      line-height: 14.4px;
+      letter-spacing: -0.2px;
+      color: var(--ink);
+    }
+
+    .margin-note em {
+      font-style: italic;
+    }
+
+    .margin-note .inline-link,
+    .inline-editorial-btn {
+      text-decoration: underline;
+      text-decoration-thickness: 0.5px;
+      text-underline-offset: 2px;
+      transition: opacity 0.25s ease;
+    }
+
+    .margin-note .inline-link:hover,
+    .inline-editorial-btn:hover {
+      opacity: 0.55;
+    }
+
+    /* Quiet Architectural Countdown & Chapter Index */
+    .countdown-margin {
+      margin-bottom: 16px;
+      padding: 10px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      text-align: left;
+    }
+
+    .cd-cell-val {
+      display: block;
+      font-size: 18px;
+      line-height: 20px;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-strong);
+    }
+
+    .cd-cell-lbl {
+      display: block;
+      font-size: 9px;
+      line-height: 12px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .story-chronology {
+      margin-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
+    .chron-row {
+      border-bottom: 1px solid var(--line);
+      padding: 10px 0;
+    }
+
+    .chron-btn {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 14px;
+      line-height: 18px;
+      text-align: left;
+      color: var(--ink-strong);
+    }
+
+    .chron-detail {
+      display: none;
+      padding-top: 6px;
+      font-size: 13px;
+      line-height: 17px;
+      color: var(--ink);
+    }
+
+    .chron-row.open .chron-detail {
+      display: block;
+    }
+
+    .fig-tag {
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding-right: 14px;
+      vertical-align: baseline;
+    }
+
+    .sticky-box {
+      position: sticky;
+      top: 96px;
+      align-self: start;
+    }
+
+    .sticky-right-stack {
+      position: sticky;
+      top: 96px;
+      align-self: start;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Left Sticky 8mm Ambient Film Box */
+    .film-thumb-card {
+      width: 100%;
+      aspect-ratio: 217 / 115;
+      background: #1C1611;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.45s var(--ease-out-expo);
+    }
+
+    .film-thumb-card:hover {
+      transform: scale(1.02);
+    }
+
+    .film-thumb-card canvas {
+      height: 100%;
+      width: 34%;
+      display: block;
+    }
+
+    .film-badge {
+      position: absolute;
+      bottom: 5px;
+      right: 6px;
+      font-size: 8px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(242, 236, 223, 0.58);
+      pointer-events: none;
+    }
+
+    .row-gap-sm { margin-top: 40px; }
+    .row-gap-md { margin-top: 64px; }
+    .row-gap-lg { margin-top: 120px; }
+    .row-gap-xl { margin-top: 155px; }
+
+    /* =====================================================================
+       HORIZONTAL DRAGGABLE & SCROLL-SCRUBBED PHOTO CAROUSELS
+       ===================================================================== */
+    .h-carousel-wrap {
+      width: 100vw;
+      overflow: hidden;
+      margin-top: 124px;
+      margin-bottom: 124px;
+      position: relative;
+      cursor: grab;
+      user-select: none;
+    }
+
+    .h-carousel-wrap.dragging {
+      cursor: grabbing;
+    }
+
+    .h-carousel-track {
+      display: flex;
+      flex-direction: row;
+      gap: 5px;
+      align-items: stretch;
+      will-change: transform;
+      padding: 0 20px;
+    }
+
+    .h-carousel-slide {
+      flex: 0 0 auto;
+      height: 621px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .h-carousel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.75s var(--ease-out-expo);
+    }
+
+    .h-carousel-slide:hover img {
+      transform: scale(1.025);
+    }
+
+    .carousel-hint-arrows {
+      position: absolute;
+      inset: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .h-carousel-wrap:hover .carousel-hint-arrows {
+      opacity: 1;
+    }
+
+    .car-arrow-btn {
+      pointer-events: auto;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.90);
+      backdrop-filter: blur(8px);
+      color: var(--ink);
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line);
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .car-arrow-btn:hover {
+      transform: scale(1.08);
+      background: #FFFFFF;
+    }
+
+    /* =====================================================================
+       ANIMATED HANDWRITTEN QUOTE SVG SECTION
+       ===================================================================== */
+    .quote-svg-section {
+      grid-column: 4 / span 6;
+      display: flex;
+      justify-content: center;
+      padding: 150px 0 40px;
+    }
+
+    .quote-svg-box {
+      width: 410px;
+      max-width: 100%;
+      color: var(--ink);
+    }
+
+    .quote-svg-box svg {
+      width: 100%;
+      height: auto;
+    }
+
+    /* =====================================================================
+       WARM KHAKI SAVE-THE-DATE DISPATCH CARD MOCKUP
+       ===================================================================== */
+    .press-frame {
+      background: linear-gradient(180deg, #DBD3B4 0%, #B8AA74 100%);
+      padding: 36px 56px 52px;
+      aspect-ratio: 453 / 604;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.55s var(--ease-out-expo);
+    }
+
+    .press-frame:hover {
+      transform: translateY(-4px);
+    }
+
+    .press-sheet {
+      background: #FAF9F6;
+      border-radius: 10px;
+      padding: 24px 22px 28px;
+      width: 100%;
+      box-shadow: 0 18px 40px rgba(42, 36, 24, 0.14);
+      color: #2A2623;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .press-sheet-headline {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      line-height: 24px;
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      color: #2D2926;
+    }
+
+    .press-sheet-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .press-sheet-photos img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+
+    .press-sheet-body {
+      font-size: 11px;
+      line-height: 14.5px;
+      color: #413C38;
+    }
+
+    .press-sheet-byline {
+      font-size: 11px;
+      font-style: italic;
+      color: #231F1D;
+      margin-top: 2px;
+    }
+
+    /* =====================================================================
+       CHAPTER II: PRE-WEDDING (FILTERABLE 3-COL STAGGERED MOSAIC)
+       ===================================================================== */
+    .mosaic-filter-bar {
+      position: sticky;
+      top: 22px;
+      z-index: 6000;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      padding: 58px 20px 10px;
+      pointer-events: none;
+    }
+
+    .mosaic-filter-pill {
+      pointer-events: auto;
+      font-size: 12px;
+      line-height: 16px;
+      padding: 4px 10px;
+      border-bottom: 1px solid transparent;
+      color: var(--ink-muted);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .mosaic-filter-pill.active,
+    .mosaic-filter-pill:hover {
+      color: var(--ink-strong);
+      border-bottom-color: var(--ink-strong);
+    }
+
+    .photo-mosaic {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      width: 100%;
+    }
+
+    .mosaic-col {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .mosaic-col-1 { padding-top: 220px; }
+    .mosaic-col-2 { padding-top: 310px; }
+    .mosaic-col-3 { padding-top: 90px; }
+
+    .mosaic-item {
+      position: relative;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .mosaic-item.is-filtered-out {
+      display: none;
+    }
+
+    .mosaic-item img {
+      width: 100%;
+      aspect-ratio: 480 / 694;
+      object-fit: cover;
+      transition: transform 0.85s var(--ease-out-expo), filter 0.5s ease;
+    }
+
+    .mosaic-item:hover img {
+      transform: scale(1.03);
+    }
+
+    .mosaic-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(35, 31, 29, 0.52) 0%, transparent 38%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 18px 20px;
+      color: #F2ECDF;
+      pointer-events: none;
+    }
+
+    .mosaic-item:hover .mosaic-overlay {
+      opacity: 1;
+    }
+
+    .mosaic-title { font-size: 16px; line-height: 20px; }
+    .mosaic-loc { font-size: 11px; opacity: 0.82; }
+
+    /* =====================================================================
+       CHAPTER III: WEEKEND (HORIZONTAL STRIP + 3-COL GUEST INDEX)
+       ===================================================================== */
+    .editions-top-strip {
+      padding-top: 84px;
+      overflow: hidden;
+      width: 100%;
+      cursor: grab;
+    }
+
+    .editions-top-strip.dragging {
+      cursor: grabbing;
+    }
+
+    .editions-track {
+      display: flex;
+      gap: 118px;
+      padding: 0 98px 46px;
+      will-change: transform;
+    }
+
+    .edition-card {
+      flex: 0 0 493px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .edition-card-img {
+      width: 493px;
+      height: 615px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .edition-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s var(--ease-out-expo);
+    }
+
+    .edition-card-img:hover img {
+      transform: scale(1.028);
+    }
+
+    .edition-card-meta {
+      display: grid;
+      grid-template-columns: 217px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .edition-roman { font-size: 13px; line-height: 16px; color: var(--ink); }
+
+    .edition-info {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .edition-title { font-size: 20px; line-height: 24px; }
+    .edition-desc { font-size: 14px; line-height: 18px; color: var(--ink); }
+
+    .weekend-ics-strip {
+      padding: 0 20px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .arrow-cta {
+      font-size: 14px;
+      font-style: italic;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      align-self: flex-start;
+      color: var(--ink);
+      transition: opacity 0.25s ease;
+    }
+
+    .arrow-cta .arr {
+      display: inline-block;
+      font-style: normal;
+      font-size: 11px;
+      transition: transform 0.28s var(--ease-out-expo);
+    }
+
+    .arrow-cta:hover .arr {
+      transform: translate(2px, -2px);
+    }
+
+    .archive-index {
+      padding: 16px 20px 60px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 20px;
+    }
+
+    .archive-row-card {
+      border-top: 1px solid var(--line);
+      padding: 20px 0 38px;
+      display: grid;
+      grid-template-columns: 177px 1fr;
+      gap: 20px;
+      cursor: pointer;
+    }
+
+    .archive-thumb {
+      width: 177px;
+      height: 219px;
+      overflow: hidden;
+    }
+
+    .archive-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.65s var(--ease-out-expo);
+    }
+
+    .archive-row-card:hover .archive-thumb img {
+      transform: scale(1.035);
+    }
+
+    .archive-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 219px;
+    }
+
+    .archive-cat { font-size: 14px; line-height: 18px; color: var(--ink); }
+    .archive-title { font-size: 20px; line-height: 24px; margin-top: 12px; }
+
+    /* =====================================================================
+       CHAPTER IV: VILLA & STAY (50/50 SPLIT 4-QUADRANT DOSSIERS)
+       ===================================================================== */
+    .interiors-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      width: 100%;
+      min-height: 100vh;
+    }
+
+    .interiors-left-photos {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .interiors-room-photo {
+      width: 100%;
+      height: 96vh;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .interiors-room-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s var(--ease-out-expo);
+    }
+
+    .interiors-room-photo:hover img {
+      transform: scale(1.02);
+    }
+
+    .interiors-right-dossiers {
+      padding: 164px 72px 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    .dossier-box {
+      border: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      position: relative;
+    }
+
+    .dossier-q {
+      padding: 18px 20px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .dossier-q-tl {
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      min-height: 280px;
+      justify-content: space-between;
+    }
+
+    .dossier-q-tr {
+      border-bottom: 1px solid var(--line);
+      align-items: center;
+      justify-content: center;
+      min-height: 280px;
+    }
+
+    .dossier-q-bl {
+      border-right: 1px solid var(--line);
+      align-items: center;
+      justify-content: center;
+      min-height: 220px;
+    }
+
+    .dossier-q-br {
+      align-items: flex-start;
+      justify-content: flex-end;
+      gap: 10px;
+      min-height: 220px;
+      font-size: 11px;
+      line-height: 15px;
+      color: var(--ink-muted);
+    }
+
+    .dossier-title { font-size: 20px; line-height: 24px; margin-bottom: 10px; color: var(--ink-strong); }
+    .dossier-desc { font-size: 12.5px; line-height: 16px; letter-spacing: -0.15px; }
+
+    .plus-toggle {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-size: 14px;
+      line-height: 1;
+      width: 22px;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-muted);
+      transition: transform 0.35s var(--ease-out-expo), color 0.25s ease;
+    }
+
+    .plus-toggle:hover,
+    .dossier-box.expanded .plus-toggle {
+      color: var(--ink);
+    }
+
+    .dossier-box.expanded .plus-toggle {
+      transform: rotate(45deg);
+    }
+
+    .dossier-specs {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.36s var(--ease-silk);
+      margin-top: 10px;
+    }
+
+    .dossier-box.expanded .dossier-specs {
+      grid-template-rows: 1fr;
+    }
+
+    .dossier-specs-inner {
+      overflow: hidden;
+      font-size: 11px;
+      line-height: 15px;
+      color: var(--ink);
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+    }
+
+    .cutout-img {
+      max-height: 165px;
+      width: auto;
+      object-fit: contain;
+      transition: transform 0.55s var(--ease-out-expo);
+      cursor: zoom-in;
+    }
+
+    .dossier-q:hover .cutout-img {
+      transform: scale(1.05);
+    }
+
+    .code-copy-inline {
+      padding: 6px 12px;
+      border: 1px solid var(--line-strong);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      color: var(--ink-strong);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .code-copy-inline:hover {
+      background: var(--ink-strong);
+      color: var(--bg);
+    }
+
+    .earth-swatch-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .earth-swatch {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .earth-swatch.active,
+    .earth-swatch:hover {
+      transform: scale(1.14);
+      box-shadow: 0 0 0 2px var(--bg), 0 0 0 3px var(--ink);
+    }
+
+    /* =====================================================================
+       MONUMENTAL FOOTER CREST & 3-COLUMN FOOTER
+       ===================================================================== */
+    .footer-monogram-zone {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 210px 0 180px;
+    }
+
+    .footer-monogram-box {
+      width: 257px;
+      height: 426px;
+      color: var(--ink-strong);
+      cursor: pointer;
+      transition: transform 0.6s var(--ease-out-expo);
+    }
+
+    .footer-monogram-box:hover {
+      transform: translateY(-4px);
+    }
+
+    .footer-monogram-box svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .site-footer {
+      width: 100%;
+      padding: 0 20px 16px;
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 20px;
+      align-items: end;
+      font-size: 12px;
+      line-height: 12px;
+      letter-spacing: -0.2px;
+    }
+
+    body:not(.chapter-alt) .site-footer {
+      display: none;
+    }
+
+    .footer-left {
+      grid-column: 1 / span 4;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .footer-ch-link {
+      color: var(--ink-muted);
+      transition: color 0.25s ease;
+    }
+
+    .footer-ch-link.active,
+    .footer-ch-link:hover {
+      color: var(--ink);
+    }
+
+    .footer-center {
+      grid-column: 5 / span 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 5px;
+      color: var(--ink-muted);
+    }
+
+    .footer-center-links {
+      display: flex;
+      gap: 5px;
+    }
+
+    .footer-center-links a:hover,
+    .footer-center-links button:hover {
+      color: var(--ink);
+    }
+
+    .footer-right {
+      grid-column: 9 / span 4;
+      display: flex;
+      justify-content: flex-end;
+      color: var(--ink-muted);
+    }
+
+    /* =====================================================================
+       MODALS (LIGHTBOX, WEEKEND READER, CINEMA, INTERACTIVE RSVP DOSSIER)
+       ===================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 12000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.36s var(--ease-silk);
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-close-corner {
+      position: fixed;
+      top: 22px;
+      right: 24px;
+      font-size: 12px;
+      letter-spacing: -0.1px;
+      padding: 6px 10px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      transition: background 0.25s ease;
+    }
+
+    .modal-close-corner:hover {
+      background: rgba(71, 64, 60, 0.08);
+    }
+
+    .lightbox-inner {
+      max-width: 820px;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox-inner img {
+      max-height: 76vh;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      font-size: 13px;
+      line-height: 18px;
+      text-align: center;
+      color: var(--ink);
+    }
+
+    .article-sheet {
+      max-width: 660px;
+      width: 100%;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      padding: 36px 38px;
+      max-height: 86vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .article-sheet img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+    }
+
+    .rsvp-toggle-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .rsvp-toggle-btn {
+      border: 1px solid var(--line-strong);
+      padding: 9px 10px;
+      font-size: 13px;
+      text-align: center;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .rsvp-toggle-btn.selected {
+      background: var(--ink-strong);
+      color: var(--bg);
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 4px;
+    }
+
+    .contact-input, .contact-select {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--line-strong);
+      padding: 8px 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      color: var(--ink);
+      outline: none;
+    }
+
+    .contact-input:focus, .contact-select:focus {
+      border-bottom-color: var(--ink);
+    }
+
+    .rsvp-checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      font-size: 14px;
+    }
+
+    .rsvp-checks label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .contact-submit {
+      align-self: flex-start;
+      padding: 9px 18px;
+      border: 1px solid var(--line-strong);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .contact-submit:hover {
+      background: var(--ink-strong);
+      color: var(--bg);
+    }
+
+    .passes-card {
+      border: 1px solid var(--line-strong);
+      padding: 22px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* =====================================================================
+       INLINE EDITORIAL RSVP SECTION (CHAPTER I · DIV 17)
+       ===================================================================== */
+    .studio-end-zone {
+      width: 100%;
+    }
+
+    /* =====================================================================
+       PLAYFUL EARTHY WEDDING FOOTER (BOOKENDING WELCOME LETTERPRESS)
+       ===================================================================== */
+    .wedding-closing-footer {
+      margin-top: 120px;
+      background: radial-gradient(ellipse at 50% 20%, #483325 0%, #3E2B1E 58%, #332218 100%);
+      color: #EFE6D5;
+      padding: 84px 20px 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .wedding-footer-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .wedding-footer-eyebrow {
+      font-size: 11px;
+      line-height: 14px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(239, 230, 213, 0.66);
+    }
+
+    .wedding-footer-headline {
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      font-weight: 400;
+      font-style: italic;
+      font-size: clamp(28px, 3.6vw, 42px);
+      line-height: 1.16;
+      letter-spacing: -0.005em;
+      color: #EFE6D5;
+      max-width: 680px;
+    }
+
+    .wedding-footer-note {
+      font-size: 17px;
+      line-height: 25px;
+      color: rgba(239, 230, 213, 0.86);
+      max-width: 600px;
+    }
+
+    .wedding-footer-details {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid rgba(239, 230, 213, 0.16);
+      border-bottom: 1px solid rgba(239, 230, 213, 0.16);
+      text-align: left;
+      margin-top: 8px;
+    }
+
+    .wedding-footer-col {
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .wedding-footer-col + .wedding-footer-col {
+      border-left: 1px solid rgba(239, 230, 213, 0.16);
+    }
+
+    .wedding-footer-col-label {
+      font-size: 10px;
+      line-height: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(239, 230, 213, 0.56);
+      margin-bottom: 4px;
+    }
+
+    .wedding-footer-col p,
+    .wedding-footer-col button,
+    .wedding-footer-col a {
+      font-size: 14px;
+      line-height: 20px;
+      color: rgba(239, 230, 213, 0.9);
+      text-align: left;
+    }
+
+    .wedding-footer-col em {
+      font-style: italic;
+      color: rgba(239, 230, 213, 0.72);
+    }
+
+    .wedding-footer-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      border-bottom: 1px solid rgba(239, 230, 213, 0.28);
+      padding-bottom: 1px;
+      transition: opacity 0.25s ease, border-color 0.25s ease;
+    }
+
+    .wedding-footer-link:hover {
+      opacity: 0.7;
+      border-bottom-color: rgba(239, 230, 213, 0.75);
+    }
+
+    .wedding-footer-bottom {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12px;
+      line-height: 16px;
+      letter-spacing: 0.04em;
+      color: rgba(239, 230, 213, 0.62);
+    }
+
+    .wedding-footer-top-btn {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #EFE6D5;
+      border: 1px solid rgba(239, 230, 213, 0.34);
+      padding: 8px 16px;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .wedding-footer-top-btn:hover {
+      background: #EFE6D5;
+      color: #3E2B1E;
+    }
+
+    .rsvp-folio-card {
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      padding: 44px 46px 42px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      position: relative;
+    }
+
+    .rsvp-folio-card::before {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(71, 64, 60, 0.08);
+      pointer-events: none;
+    }
+
+    .rsvp-folio-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 8px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .rsvp-folio-eyebrow {
+      font-size: 11px;
+      line-height: 14px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .rsvp-folio-title {
+      font-family: 'Cormorant Garamond', var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(26px, 2.7vw, 34px);
+      line-height: 1.12;
+      letter-spacing: 0.01em;
+      color: var(--ink-strong);
+    }
+
+    .rsvp-folio-sub {
+      font-size: 16px;
+      line-height: 22px;
+      font-style: italic;
+      color: var(--ink);
+      max-width: 440px;
+    }
+
+    .rsvp-field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .rsvp-field-label {
+      display: block;
+      font-size: 10px;
+      line-height: 12px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .rsvp-inline-form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .rsvp-inline-form .rsvp-toggle-btn.selected {
+      background: #3E2B1E;
+      border-color: #3E2B1E;
+      color: #EFE6D5;
+    }
+
+    .rsvp-inline-events {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: opacity 0.25s ease;
+    }
+
+    .rsvp-inline-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-top: 6px;
+    }
+
+    .rsvp-inline-form .contact-submit:hover,
+    .rsvp-pass-actions .contact-submit:hover {
+      background: #3E2B1E;
+      border-color: #3E2B1E;
+      color: #EFE6D5;
+    }
+
+    .rsvp-pass-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 6px;
+    }
+
+    .rsvp-inline-pass {
+      border: 1px solid var(--line-strong);
+      padding: 24px 26px;
+      background: #FAF9F6;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    .rsvp-inline-pass-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+      margin-bottom: 4px;
+    }
+
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+      transition: opacity 0.85s var(--ease-out-expo), transform 0.85s var(--ease-out-expo);
+    }
+
+    .reveal-on-scroll.in-view {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* =====================================================================
+       RESPONSIVE BREAKPOINTS (<= 768px / 390px / 360px)
+       ===================================================================== */
+    @media (max-width: 768px) {
+      html { font-size: 18px; line-height: 21.6px; }
+
+      #introCurtain::before { inset: 10px; }
+      .welcome-names { font-size: clamp(32px, 8.6vw, 44px); }
+      .welcome-amp { font-size: clamp(22px, 5.4vw, 30px); }
+      #introBioBox { margin-top: 16px; width: 310px; gap: 10px; }
+      #introBioText { font-size: 15px; line-height: 1.38; }
+      .welcome-motifs { gap: 18px; }
+      .welcome-motif { width: 32px; height: 32px; }
+
+      #siteHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 20px;
+        height: 52px;
+      }
+
+      .header-logo {
+        position: fixed;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        margin: 0;
+        width: 124px;
+      }
+
+      .header-actions {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-top: 0;
+      }
+
+      .header-sig { display: none; }
+      #navMatrix { display: none !important; }
+
+      .ed-grid {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+        gap: 0;
+      }
+
+      .col-center-4,
+      .col-wide-6,
+      .col-margin-right,
+      .col-margin-left,
+      .col-collage,
+      .spotlight-left-col,
+      .spotlight-right-col,
+      .quote-svg-section {
+        grid-column: 1 / -1;
+      }
+
+      .spotlight-left-col {
+        margin-bottom: 32px;
+      }
+
+      .spotlight-right-col {
+        margin-top: 32px;
+      }
+
+      .spotlight-two-col-copy {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .collage-board {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .collage-col-3 {
+        grid-column: 1 / -1;
+      }
+
+      .collage-col-4 {
+        grid-column: 1 / -1;
+        padding-bottom: 0;
+        flex-direction: row;
+        align-items: flex-end;
+        gap: 12px;
+      }
+
+      .collage-col-4 .collage-photo {
+        width: 48%;
+      }
+
+      .collage-top-left-pair {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+      }
+
+      .collage-top-left-pair .collage-photo {
+        width: 100%;
+      }
+
+      .collage-bottom-pair {
+        width: 100%;
+      }
+
+      .col-margin-right {
+        max-width: 260px;
+        margin: 28px auto 0;
+      }
+
+      .col-margin-left { display: none; }
+
+      .lead-para,
+      .body-para {
+        font-size: 18px;
+        line-height: 21.6px;
+        text-indent: 54px;
+      }
+
+      .body-para { text-indent: 0; }
+      .h-carousel-slide { height: 390px; }
+
+      .photo-mosaic { grid-template-columns: 1fr; }
+      .mosaic-col-1, .mosaic-col-2, .mosaic-col-3 { padding-top: 0; }
+      .mosaic-filter-bar { padding-top: 72px; gap: 10px; }
+
+      .archive-index { grid-template-columns: 1fr; }
+      .archive-row-card { grid-template-columns: 120px 1fr; gap: 14px; }
+      .archive-thumb { width: 120px; height: 150px; }
+      .archive-copy { min-height: 150px; }
+
+      .edition-card { flex: 0 0 320px; }
+      .edition-card-img { width: 320px; height: 400px; }
+      .edition-card-meta { grid-template-columns: 1fr; }
+
+      .interiors-split { grid-template-columns: 1fr; }
+      .interiors-room-photo { height: 60vh; }
+      .interiors-right-dossiers { padding: 40px 20px 100px; }
+      .dossier-box { grid-template-columns: 1fr; }
+      .dossier-q-tl, .dossier-q-bl { border-right: none; }
+
+      .rsvp-folio-card { padding: 28px 20px; }
+      .rsvp-folio-title { font-size: clamp(24px, 6.2vw, 30px); }
+      .rsvp-field-row { grid-template-columns: 1fr; gap: 16px; }
+      .wedding-closing-footer { margin-top: 84px; padding: 56px 16px 96px; }
+      .wedding-footer-details { grid-template-columns: 1fr; }
+      .wedding-footer-col { padding: 20px 14px; }
+      .wedding-footer-col + .wedding-footer-col { border-left: none; border-top: 1px solid rgba(239, 230, 213, 0.16); }
+      .wedding-footer-bottom { justify-content: center; text-align: center; }
+
+      .about-center-note { display: none; }
+      .about-right-col {
+        grid-column: 1 / -1;
+        max-width: 280px;
+        margin: 0 auto;
+        padding-top: 96px;
+      }
+
+      .site-footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-bottom: 32px;
+        gap: 10px;
+      }
+
+      .footer-left, .footer-center, .footer-right {
+        grid-column: 1 / -1;
+        justify-content: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #heroWordmark,
+      #introBioText .char-reveal,
+      .welcome-details,
+      #introHint,
+      .col-collage .collage-photo {
+        transition: none !important;
+        transition-delay: 0ms !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CORTINILLA DE BIENVENIDA TIPOGRÁFICA Y MOTIVOS ILUSTRADOS -->
+  <div id="introCurtain" role="button" tabindex="0" aria-label="Abrir invitación de boda">
+    <div class="welcome-card-inner">
+      <div id="heroWordmark">
+        <div class="welcome-top-crest" aria-hidden="true">
+          <svg viewBox="0 0 48 30" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+            <path class="motif-stroke" d="M8 22 C13 15, 20 12, 24 15 C28 12, 35 15, 40 22" />
+            <path class="motif-stroke" d="M24 15 L24 5 M21 9 L24 5 L27 9" />
+            <path class="motif-stroke" d="M13 19 Q11 14 14 11 Q17 14 15 19" />
+            <path class="motif-stroke" d="M35 19 Q37 14 34 11 Q31 14 33 19" />
+          </svg>
+        </div>
+        <h1 class="welcome-names" aria-label="Diego y Carla">
+          <span class="welcome-names-line">Diego</span>
+          <span class="welcome-amp">&amp;</span>
+          <span class="welcome-names-line">Carla</span>
+        </h1>
+      </div>
+
+      <div id="introBioBox">
+        <p id="introBioText" data-lines="Junto con nuestras familias|os invitamos con toda ilusión|a celebrar nuestra boda"></p>
+
+        <div class="welcome-details">
+          <div class="welcome-date-block">
+            <em>Sábado, 16 de octubre de 2027</em><br />
+            <em>a las 17:30 de la tarde</em>
+          </div>
+
+          <div class="welcome-venue-block">
+            Masía del Túria &middot; Invernadero y Naranjal
+            <span class="welcome-venue-sub">Riba-roja de Túria &middot; València</span>
+          </div>
+
+          <div class="welcome-reception">cóctel, cena y barra libre hasta el amanecer</div>
+
+          <div class="welcome-motifs" id="welcomeMotifs" aria-label="Motivos de boda ilustrados a mano">
+            <div class="welcome-motif" title="Alianzas">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-label="Alianzas entrelazadas">
+                <path class="motif-stroke" d="M15.5 38.5 C12.5 33.5, 14.5 25.5, 21 22.5 C27.5 19.5, 35.5 22.5, 37.5 28.5 C39.5 34.5, 36.5 41.5, 29.5 43.5 C23.5 45.2, 18 42.5, 15.5 38.5 Z" />
+                <path class="motif-stroke" d="M26.5 36.5 C25.5 30.2, 29.5 24, 36 23 C43 22, 49.5 27.2, 49.5 34.2 C49.5 41.2, 43.2 46.2, 36.2 45.2 C31 44.5, 27.5 41, 26.5 36.5 Z" />
+                <path class="motif-stroke" d="M33 21.5 L35.2 15 L42.8 15 L45 21.5 L39 24.5 Z" />
+                <path class="motif-stroke" d="M35.2 15 L39 24.5 M42.8 15 L39 24.5 M33 21.5 L45 21.5" />
+                <path class="motif-stroke" d="M39 7.5 L39 11 M29.5 11.5 L32 13.8 M48.5 11.5 L46 13.8" />
+              </svg>
+            </div>
+
+            <div class="welcome-motif" title="Tarta nupcial">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-label="Tarta nupcial">
+                <path class="motif-stroke" d="M13 47.5 Q32 50 51 47.5" />
+                <path class="motif-stroke" d="M29.2 49 L28.2 54.5 M34.8 49 L35.8 54.5 M21.5 55.5 Q32 54 42.5 55.5" />
+                <path class="motif-stroke" d="M17.2 47.5 L17.8 38.2 Q32 36.8 46.2 38.2 L46.8 47.5" />
+                <path class="motif-stroke" d="M18 40.5 Q22.5 43.5 27.2 40.5 Q32 43.5 36.8 40.5 Q41.5 43.5 46 40.5" />
+                <path class="motif-stroke" d="M21.8 37.8 L22.2 29.2 Q32 28 41.8 29.2 L42.2 37.8" />
+                <path class="motif-stroke" d="M22.5 31.8 Q27.2 34.2 32 31.8 Q36.8 34.2 41.5 31.8" />
+                <path class="motif-stroke" d="M26 28.8 L26.4 21.2 Q32 20.2 37.6 21.2 L38 28.8" />
+                <path class="motif-stroke" d="M32 20.5 Q31.5 14.5 34.2 10" />
+                <path class="motif-stroke" d="M32 16.5 Q26.8 14.5 25.8 11.8 Q29.5 12 32 16.5" />
+                <path class="motif-stroke" d="M32.6 14.2 Q37.4 12.2 38.8 9.6 Q35.4 10.2 32.6 14.2" />
+              </svg>
+            </div>
+
+            <div class="welcome-motif" title="Brindis de cava">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-label="Copa de cava">
+                <path class="motif-stroke" d="M16.5 20.5 Q32 19 47.5 20.5 C46.5 30.5, 40 35.5, 32 35.5 C24 35.5, 17.5 30.5, 16.5 20.5 Z" />
+                <path class="motif-stroke" d="M18.8 25 Q25.5 26.6 32 25 Q38.5 23.4 45.2 25" />
+                <path class="motif-stroke" d="M32 35.5 C32 41.5, 31.8 47.5, 32 52.5" />
+                <path class="motif-stroke" d="M22 54 Q32 52 42 54" />
+                <path class="motif-stroke" d="M28.5 14.5 C28.5 13.7, 29.8 13.7, 29.8 14.5 C29.8 15.3, 28.5 15.3, 28.5 14.5 Z" />
+                <path class="motif-stroke" d="M34.8 11.5 C34.8 10.6, 36.3 10.6, 36.3 11.5 C36.3 12.4, 34.8 12.4, 34.8 11.5 Z" />
+                <path class="motif-stroke" d="M31.2 8.2 C31.2 7.5, 32.4 7.5, 32.4 8.2 C32.4 8.9, 31.2 8.9, 31.2 8.2 Z" />
+              </svg>
+            </div>
+
+            <div class="welcome-motif" title="Arco de la Masía y olivo">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-label="Arco valenciano y rama de olivo">
+                <path class="motif-stroke" d="M16.5 51 L17 28 C17 15.5, 47 15.5, 47 28 L47.5 51" />
+                <path class="motif-stroke" d="M12.5 51.5 Q32 52 51.5 51.5" />
+                <path class="motif-stroke" d="M21 44 Q26.5 42.5 32 44 Q37.5 45.5 43 44" />
+                <path class="motif-stroke" d="M26.5 37.5 A5.5 5.5 0 0 1 37.5 37.5" />
+                <path class="motif-stroke" d="M21 48.5 Q22.5 33.5 31.5 23.5" />
+                <path class="motif-stroke" d="M22.8 41.2 Q18.2 39 19.2 36 Q22.8 37.2 22.8 41.2" />
+                <path class="motif-stroke" d="M24.8 34.2 Q20.4 31.6 21.8 28.6 Q25.4 30.2 24.8 34.2" />
+                <path class="motif-stroke" d="M27.8 28.6 Q32 27.6 33.2 30.4 Q29.6 31.2 27.8 28.6" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div id="introSigWrap"><svg viewBox="0 0 320 96" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-label="Firma de Diego y Carla">
+  <path class="sig-stroke" d="M34 32 C33 42, 32 52, 32 60"/>
+  <path class="sig-stroke" d="M28 36 C42 30, 56 36, 55 48 C54 58, 40 62, 29 59"/>
+  <path class="sig-stroke" d="M62 49 C62 53, 63 57, 65 59"/>
+  <path class="sig-stroke" d="M62 42 L63 43"/>
+  <path class="sig-stroke" d="M70 54 C75 54, 80 51, 79 48 C78 45, 72 46, 70 51 C69 55, 73 59, 79 58"/>
+  <path class="sig-stroke" d="M92 48 C87 47, 83 51, 84 55 C85 59, 91 58, 93 52 C94 49, 93 58, 92 67 C91 73, 85 73, 83 68"/>
+  <path class="sig-stroke" d="M101 49 C97 51, 97 58, 102 59 C107 59, 110 53, 107 49 C105 47, 102 48, 101 49"/>
+  <path class="sig-stroke" d="M139 58 C134 54, 126 46, 126 41 C126 37, 132 36, 134 40 C136 44, 124 51, 124 56 C124 60, 131 61, 136 56 C139 53, 142 49, 143 47"/>
+  <path class="sig-stroke" d="M176 38 C169 34, 159 37, 156 45 C154 53, 159 60, 168 60 C173 60, 177 57, 179 55"/>
+  <path class="sig-stroke" d="M192 49 C187 47, 182 50, 182 55 C182 59, 188 59, 192 54 C193 51, 193 57, 195 59"/>
+  <path class="sig-stroke" d="M201 59 C201 54, 201 49, 203 48 C205 47, 208 49, 210 50"/>
+  <path class="sig-stroke" d="M216 34 C216 42, 216 53, 218 58 C219 60, 222 58, 224 57"/>
+  <path class="sig-stroke" d="M236 49 C231 47, 226 50, 226 55 C226 59, 232 59, 236 54 C237 51, 237 57, 239 59"/>
+  <path class="sig-stroke" d="M242 56 C258 51, 274 44, 288 35"/>
+</svg></div>
+      </div>
+    </div>
+    <div id="introHint">Desliza o pulsa para abrir la invitación &darr;</div>
+  </div>
+
+  <!-- MATRIZ DE NAVEGACIÓN 2x2 (CAPÍTULOS II-IV) -->
+  <nav id="navMatrix" data-active="studio" aria-label="Navegación por capítulos">
+    <div class="nav-row nav-row-top">
+      <button type="button" class="nav-cell cell-studio active" data-chapter="studio"><span>I. Invitación</span></button>
+      <button type="button" class="nav-cell cell-photo" data-chapter="photographs"><span>II. Preboda</span></button>
+    </div>
+    <div class="nav-row nav-row-bot">
+      <button type="button" class="nav-cell cell-editions" data-chapter="editions"><span>III. Fin de Semana</span></button>
+      <button type="button" class="nav-cell cell-interiors" data-chapter="interiors"><span>IV. Masía &amp; Viaje</span></button>
+    </div>
+  </nav>
+
+  <!-- CABECERA COMPACTA FIJA (CAPÍTULOS II-IV) -->
+  <header id="siteHeader">
+    <div class="header-logo" role="button" tabindex="0" aria-label="Volver al Capítulo I Invitación" onclick="window.WeddingSite.switchChapter('studio')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.WeddingSite.switchChapter('studio');}">
+      <svg viewBox="0 0 218 30" fill="none" aria-hidden="true">
+        <text x="109" y="21" text-anchor="middle" font-family="'Cormorant Garamond', 'EB Garamond', Georgia, serif" font-size="22" font-weight="400" letter-spacing="0.4" fill="currentColor">Diego <tspan font-style="italic">&amp;</tspan> Carla</text>
+      </svg>
+    </div>
+    <div class="header-actions">
+      <button type="button" class="header-link" id="aboutToggleBtn">Nuestra Historia</button>
+      <button type="button" class="header-link" id="contactOpenBtn">Confirmar</button>
+    </div>
+    <div class="header-sig" role="button" tabindex="0" aria-label="Volver al Capítulo I Invitación" onclick="window.WeddingSite.switchChapter('studio')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.WeddingSite.switchChapter('studio');}">
+      <svg viewBox="0 0 320 96" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M34 32 C33 42, 32 52, 32 60"/>
+        <path d="M28 36 C42 30, 56 36, 55 48 C54 58, 40 62, 29 59"/>
+        <path d="M62 49 C62 53, 63 57, 65 59"/>
+        <path d="M62 42 L63 43"/>
+        <path d="M70 54 C75 54, 80 51, 79 48 C78 45, 72 46, 70 51 C69 55, 73 59, 79 58"/>
+        <path d="M92 48 C87 47, 83 51, 84 55 C85 59, 91 58, 93 52 C94 49, 93 58, 92 67 C91 73, 85 73, 83 68"/>
+        <path d="M101 49 C97 51, 97 58, 102 59 C107 59, 110 53, 107 49 C105 47, 102 48, 101 49"/>
+        <path d="M139 58 C134 54, 126 46, 126 41 C126 37, 132 36, 134 40 C136 44, 124 51, 124 56 C124 60, 131 61, 136 56 C139 53, 142 49, 143 47"/>
+        <path d="M176 38 C169 34, 159 37, 156 45 C154 53, 159 60, 168 60 C173 60, 177 57, 179 55"/>
+        <path d="M192 49 C187 47, 182 50, 182 55 C182 59, 188 59, 192 54 C193 51, 193 57, 195 59"/>
+        <path d="M201 59 C201 54, 201 49, 203 48 C205 47, 208 49, 210 50"/>
+        <path d="M216 34 C216 42, 216 53, 218 58 C219 60, 222 58, 224 57"/>
+        <path d="M236 49 C231 47, 226 50, 226 55 C226 59, 232 59, 236 54 C237 51, 237 57, 239 59"/>
+        <path d="M242 56 C258 51, 274 44, 288 35"/>
+      </svg>
+    </div>
+  </header>
+
+  <!-- PANEL DESPLEGABLE NUESTRA HISTORIA -->
+  <div id="aboutOverlay" role="dialog" aria-modal="true" aria-label="Sobre Diego y Carla">
+    <div class="about-center-note">
+      <p><em>Riba-roja de Túria · 15–17 de octubre de 2027</em></p>
+      <p>Ocho otoños después de coincidir en una librería de café de especialidad un viernes lluvioso y acabar cenando tapas en El Carmen, reunimos a nuestra gente más querida entre naranjos y riberas del Túria para brindar y bailar hasta que salga el sol.</p>
+    </div>
+    <div class="about-right-col">
+      <div>
+        <p>Masía del Túria &middot; Invernadero y Naranjal</p>
+        <p>Camí de la Vallesa, Riba-roja de Túria (València)</p>
+      </div>
+      <div>
+        <a href="#invitacion" onclick="event.preventDefault(); window.WeddingSite.openRsvp();">Confirmar asistencia antes del 31 de agosto</a>
+        <a href="#findesemana" onclick="event.preventDefault(); window.WeddingSite.switchChapter('editions');">Programa de preboda, boda y esmorzaret</a>
+        <a href="#masia" onclick="event.preventDefault(); window.WeddingSite.switchChapter('interiors');">Autobuses, alojamiento y vestimenta</a>
+      </div>
+      <button class="about-close-btn" id="aboutCloseBtn">[ Cerrar · Esc ]</button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CHAPTER STAGE
+       ===================================================================== -->
+  <main id="chapterStage">
+
+    <!-- ==================== CAPÍTULO I: INVITACIÓN ==================== -->
+    <section id="view-studio" class="chapter-view active">
+      <div class="studio-top-spacer"></div>
+
+      <!-- Bloque 1: Retrato preboda con luz de mañana -->
+      <div class="ed-grid">
+        <div class="col-center-4 figure-frame">
+          <img class="ratio-3-4 is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_hero.jpg" alt="Diego y Carla riendo tomando café de mañana bajo la sombra de los olivos" onclick="window.WeddingSite.openLightbox(this.src, 'Café de mañana bajo los olivos · Carrete preboda en Riba-roja de Túria')" />
+          <span class="caption-micro">Sesión preboda entre olivos y piedra &middot; Kodak Portra 400</span>
+        </div>
+      </div>
+
+      <!-- Bloque 2: Párrafo principal + Cuenta atrás y nota RSVP -->
+      <div class="ed-grid row-gap-sm">
+        <div class="col-wide-6">
+          <p class="lead-para">DIEGO y CARLA os invitan con toda ilusión a celebrar su boda del viernes 15 al domingo 17 de octubre de 2027 en Riba-roja de Túria, València. Ocho otoños después de compartir mesa y café bajo la lluvia en El Carmen, reunimos a nuestra gente más querida entre naranjos y riberas del Túria para brindar sin prisas y bailar hasta el amanecer<sup>1</sup>.</p>
+        </div>
+        <div class="col-margin-right">
+          <div class="countdown-margin" aria-label="Tiempo restante hasta el 16 de octubre de 2027">
+            <div><span class="cd-cell-val" id="cdDays">---</span><span class="cd-cell-lbl">Días</span></div>
+            <div><span class="cd-cell-val" id="cdHours">--</span><span class="cd-cell-lbl">Hrs</span></div>
+            <div><span class="cd-cell-val" id="cdMin">--</span><span class="cd-cell-lbl">Min</span></div>
+          </div>
+          <p class="margin-note"><sup>1</sup> <em>Confirma tu plaza.</em> Por favor indícanos asistencia, menú, alergias y si necesitas autobús lanzadera desde València en el <button class="inline-link" onclick="window.WeddingSite.openRsvp()">formulario RSVP</button> antes del 31 de agosto de 2027, o <button class="inline-link" onclick="window.WeddingSite.downloadIcs()">guarda el fin de semana (.ics)</button>.</p>
+        </div>
+      </div>
+
+      <!-- Bloque 3: Relato centrado + Cronología desplegable -->
+      <div class="ed-grid row-gap-md">
+        <div class="col-center-4 body-stack reveal-on-scroll">
+          <p class="body-para">Lo que empezó entre libros de arquitectura y cafés en El Carmen fue creciendo entre domingos de paella en la huerta, mudanzas compartidas en Ruzafa y cada otoño recorriendo en bici las sendas del Parc Natural del Túria.</p>
+          <p class="body-para">Más que un evento formal de unas horas, soñamos con un fin de semana completo para juntar a los amigos de toda la vida y a nuestras familias alrededor de una buena mesa, buen vino y música en directo hasta que salga el sol.</p>
+
+          <div class="story-chronology" aria-label="Nuestra historia">
+            <div class="chron-row open">
+              <button type="button" class="chron-btn"><span><em>Nov 2019</em> &middot; Otoño en El Carmen</span><span>&minus;</span></button>
+              <div class="chron-detail">Coincidimos buscando el mismo libro un viernes de gota fría en València; la charla se alargó entre cafés de especialidad, cañas en el barrio y siete días seguidos sin despedirnos.</div>
+            </div>
+            <div class="chron-row">
+              <button type="button" class="chron-btn"><span><em>May 2022</em> &middot; Nuestro piso en Ruzafa</span><span>+</span></button>
+              <div class="chron-detail">Juntamos dos estanterías en un salón lleno de plantas, adoptamos a Coco y convertimos los domingos en ritual fijo de arroz al horno, vinilos y sobremesas largas.</div>
+            </div>
+            <div class="chron-row">
+              <button type="button" class="chron-btn"><span><em>Oct 2026</em> &middot; Mirador del Túria</span><span>+</span></button>
+              <div class="chron-detail">Al terminar una ruta entre pinares y naranjos por Riba-roja de Túria, con el sol cayendo sobre el río, Diego sacó el anillo y brindamos con cava frente a la masía.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloque 4: Collage editorial asimétrico de preboda -->
+      <div class="ed-grid row-gap-lg">
+        <div class="col-collage reveal-on-scroll">
+          <div class="collage-board">
+            <div class="collage-col-1">
+              <div class="collage-top-left-pair">
+                <div class="collage-photo collage-ratio-1-1" style="--stagger:0;">
+                  <img class="is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/collage_clara_sunlight_1794895017957.jpg" alt="Carla sonriendo con luz filtrada entre hojas de olivo y piedra caliza" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Luz de mañana junto al muro de piedra &middot; Riba-roja de Túria')" />
+                </div>
+              </div>
+              <div class="collage-photo collage-ratio-3-4" style="--stagger:4;">
+                <img class="is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_walk.jpg" alt="Diego y Carla paseando del brazo por escalones de piedra entre cipreses y arcos cálidos" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Paseo de tarde por la escalinata de piedra &middot; Sesión preboda')" />
+              </div>
+            </div>
+
+            <div class="collage-col-2">
+              <div class="collage-photo collage-ratio-3-4" style="--stagger:1;">
+                <img class="is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/collage_julian_grove_1794895019395.jpg" alt="Diego junto a macetas de cítricos y arcos de piedra mediterránea" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Patio de los naranjos y limoneros &middot; Carrete preboda')" />
+              </div>
+              <div class="collage-photo collage-ratio-4-3" style="--stagger:5;">
+                <img src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_hands.jpg" alt="Manos entrelazadas sobre mesa de piedra con té, manzanilla y sobre artesanal" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Promesa tranquila bajo los olivos &middot; El anillo')" />
+              </div>
+              <div class="collage-photo collage-ratio-4-3" style="--stagger:8;">
+                <img class="is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/collage_cafe_laugh_1794895020762.jpg" alt="Diego y Carla riendo con café y dulces en una terraza soleada" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Café de domingo y risas antes de empezar')" />
+              </div>
+            </div>
+
+            <div class="collage-col-3">
+              <div class="collage-photo collage-ratio-4-3" style="--stagger:2;">
+                <img class="is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/collage_ravello_terrace_1794895020544.jpg" alt="Diego y Carla juntos en la balaustrada de piedra al atardecer" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Hora dorada en la terraza de la masía')" />
+              </div>
+              <div class="collage-bottom-pair">
+                <div class="collage-photo collage-ratio-4-5" style="--stagger:6;">
+                  <img class="is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_kyoto.jpg" alt="Diego y Carla caminando con cafés por una calle otoñal durante su viaje" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Recuerdo de nuestro viaje de otoño juntos')" />
+                </div>
+                <div class="collage-bottom-right-stack">
+                  <div class="collage-photo collage-ratio-1-1" style="--stagger:7;">
+                    <img class="is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_hero.jpg" alt="Diego y Carla riendo bajo la sombra de los olivos" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Sombra de olivos y luz mediterránea &middot; Kodak Portra 400')" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="collage-col-4">
+              <div class="collage-photo collage-ratio-1-1" style="--stagger:3;">
+                <img class="is-portrait-safe" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/collage_closeup_smile_1794895025424.jpg" alt="Primer plano de Diego y Carla sonriendo junto a buganvillas y piedra cálida" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Luz de tarde entre buganvillas')" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloque 5: Ritmo del fin de semana -->
+      <div class="ed-grid row-gap-sm">
+        <div class="col-wide-6 reveal-on-scroll">
+          <p class="lead-para">Durante tres días—desde la preboda informal del viernes con vermú y tapas hasta la ceremonia civil del sábado y el esmorzaret valenciano del domingo—hemos reservado cada jardín de la Masía del Túria en exclusiva para vosotros. Consulta el <button class="inline-editorial-btn" onclick="window.WeddingSite.switchChapter('editions')">programa del fin de semana</button> o la <button class="inline-editorial-btn" onclick="window.WeddingSite.switchChapter('interiors')">guía de buses y estancia</button>.</p>
+        </div>
+      </div>
+
+      <!-- Bloque 6: Acto I Ceremonia & Banquete -->
+      <div class="ed-grid row-gap-xl">
+        <div class="spotlight-left-col reveal-on-scroll">
+          <div>
+            <span class="spotlight-eyebrow">Acto I &middot; Ceremonia e Invernadero</span>
+            <blockquote class="spotlight-quote">&laquo;Luz de octubre sobre piedra caliza, entre el aroma a azahar y las riberas del Túria.&raquo;</blockquote>
+          </div>
+
+          <div class="spotlight-ledger" aria-label="Horarios del sábado">
+            <div class="spotlight-ledger-row">
+              <span class="spotlight-ledger-time">17:00</span>
+              <span>Llegada de autobuses, recepción y cuarteto acústico bajo los cipreses</span>
+            </div>
+            <div class="spotlight-ledger-row">
+              <span class="spotlight-ledger-time">17:30</span>
+              <span>Ceremonia civil sin pantallas y lluvia de hojas de olivo</span>
+            </div>
+            <div class="spotlight-ledger-row">
+              <span class="spotlight-ledger-time">18:45</span>
+              <span>Cóctel en el jardín: cortador de jamón, fideuà y Agua de Valencia</span>
+            </div>
+            <div class="spotlight-ledger-row">
+              <span class="spotlight-ledger-time">21:00</span>
+              <span>Cena en el invernadero, barra libre, DJ y recena a medianoche</span>
+            </div>
+          </div>
+
+          <div class="figure-frame">
+            <img style="aspect-ratio:4/3;" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/ravello_quartet_terrace_1794926403945.jpg" alt="Pérgola ajardinada con violonchelo y atriles de música en vivo preparados para la ceremonia" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Paseo de la Pérgola &middot; Música en directo desde las 17:00')" />
+            <span class="caption-micro">Paseo de la Pérgola &middot; Música en directo a las 17:00</span>
+          </div>
+        </div>
+
+        <div class="col-center-4 reveal-on-scroll">
+          <div class="figure-frame">
+            <img class="ratio-3-4" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_loggia.jpg" alt="Galería de piedra e invernadero de cristal rodeado de jardines mediterráneos" onclick="window.WeddingSite.openLightbox(this.src, 'Pérgola e Invernadero de la Masía del Túria &middot; Sábado 17:30')" />
+            <span class="caption-micro">Logia de Cipreses e Invernadero, Masía del Túria</span>
+          </div>
+          <div class="spotlight-two-col-copy">
+            <p class="spotlight-dropcap">A las cinco y media comienzan los votos entre palabras de amigos y hermanos. Después, el cóctel se alarga al aire libre con música acústica mientras cae la tarde.</p>
+            <p>Al anochecer se abren las puertas de hierro del invernadero: mesas largas de lino, velas de cera, vinos valencianos y, tras el brindis, barra libre y recena hasta las cuatro y media.</p>
+          </div>
+        </div>
+
+        <div class="spotlight-right-col reveal-on-scroll">
+          <p class="margin-note"><span class="fig-tag">SÁB 17:30</span>Intercambiaremos los votos en el jardín histórico antes de pasar al cóctel de bienvenida, la cena en el invernadero y la fiesta hasta bien entrada la madrugada.</p>
+          <p class="margin-note spotlight-subnote"><span class="fig-tag">MÚSICA</span>Cuarteto de cuerda en la ceremonia, grupo indie en directo durante el cóctel y sesión de DJ con clásicos españoles, indie y electrónica en la barra libre.</p>
+
+          <div class="figure-frame spotlight-photo-offset">
+            <img class="ratio-3-4" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/conservatory_supper_table_1794925721809.jpg" alt="Mesa de banquete iluminada con velas de cera, higos, cítricos y cristal en el invernadero al anochecer" referrerPolicy="no-referrer" onclick="window.WeddingSite.openLightbox(this.src, 'Cena en el Invernadero &middot; Producto valenciano, velas y brindis a las 21:00')" />
+            <span class="caption-micro">Mesa del Invernadero &middot; Cena a las 21:00</span>
+          </div>
+          <p class="margin-note"><em>39&deg;32&prime;51&Prime;N 0&deg;34&prime;06&Prime;O &middot; Riba-roja de Túria, València</em></p>
+        </div>
+      </div>
+
+      <!-- Bloque 7: Carrusel Horizontal #1 -->
+      <div class="h-carousel-wrap" data-carousel="c1">
+        <div class="h-carousel-track" id="track-c1"></div>
+        <div class="carousel-hint-arrows">
+          <button class="car-arrow-btn" onclick="window.WeddingSite.nudgeCarousel('c1', 360)" aria-label="Anterior">&#8249;</button>
+          <button class="car-arrow-btn" onclick="window.WeddingSite.nudgeCarousel('c1', -360)" aria-label="Siguiente">&#8250;</button>
+        </div>
+      </div>
+
+      <!-- Bloque 8: Nota de acceso y autobuses -->
+      <div class="ed-grid">
+        <div class="col-center-4 reveal-on-scroll">
+          <p class="body-para">Tanto si venís en AVE a València Joaquín Sorolla, aterrizáis en Manises (a quince minutos de la masía) o subís desde el centro en nuestros autobuses lanzadera, todo está conectado para que no tengáis que coger el coche.</p>
+        </div>
+      </div>
+
+      <!-- Bloque 9: Preboda & Vestimenta -->
+      <div class="ed-grid row-gap-lg">
+        <div class="col-margin-left sticky-box" aria-hidden="true"></div>
+        <div class="col-center-4 figure-frame reveal-on-scroll">
+          <img class="ratio-3-4" style="object-position:58% center;" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_aperitivo.jpg" alt="Mesa de aperitivo en patio de piedra con vermú, aceitunas, pan rústico e higos" onclick="window.WeddingSite.openLightbox(this.src, 'Preboda del viernes &middot; Vermú, tapas valencianas y reencuentro a las 19:30')" />
+          <span class="caption-micro">Preboda en el Claustro &middot; Viernes a las 19:30</span>
+        </div>
+        <div class="col-margin-right sticky-right-stack">
+          <p class="margin-note"><span class="fig-tag">VIE 19:30</span>Abrimos el fin de semana con una preboda relajada: cerveza fría, vermú, clóchinas, cocas saladas y primeras risas para romper el hielo entre todos.</p>
+          <p class="margin-note"><span class="fig-tag">VESTIMENTA</span>Arreglo informal para la preboda del viernes; boda de tarde-noche el sábado (vestido largo o midi, traje en tonos tierra, olivo u oscuros; mejor tacón ancho para la piedra y el jardín).</p>
+        </div>
+      </div>
+
+      <!-- Bloque 10: Detalle de boda & Alojamiento -->
+      <div class="ed-grid row-gap-lg">
+        <div class="col-wide-6 reveal-on-scroll">
+          <p class="lead-para">Vuestra compañía en Riba-roja es el mejor regalo que podemos pedir. Para quienes venís de fuera hemos bloqueado habitaciones a tarifa especial en València centro y junto a la masía, además de organizar autobuses de ida y vuelta en dos horarios de regreso (01:30 y 04:00).</p>
+        </div>
+        <div class="col-margin-right reveal-on-scroll">
+          <p class="margin-note">Usa el código <em>DIEGOCARLA27</em> antes del 15 de agosto de 2027, o cópialo directamente en <button class="inline-link" onclick="window.WeddingSite.switchChapter('interiors')">Masía &amp; Viaje</button>.</p>
+        </div>
+      </div>
+
+      <!-- Bloque 11: Ceremonia sin móviles -->
+      <div class="ed-grid row-gap-md">
+        <div class="col-center-4 reveal-on-scroll">
+          <p class="body-para">Durante la ceremonia civil del sábado os pedimos guardar los móviles y cámaras en el bolsillo o en el bolso: queremos ver vuestras caras y sonrisas cuando suene la música y empecemos el camino hacia el altar.</p>
+        </div>
+      </div>
+
+      <!-- Bloque 12: Cita caligráfica animada en español -->
+      <div class="ed-grid">
+        <div class="quote-svg-section">
+          <div class="quote-svg-box" id="quoteSvgBox">
+            <svg viewBox="0 0 460 215" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-label="Brindar sin prisas, bailar hasta el alba — Diego y Carla">
+  <path class="draw-stroke" d="M72 30 L70 55"/>
+  <path class="draw-stroke" d="M72 31 C84 29, 88 36, 82 41 C76 43, 71 43, 71 43 C85 43, 90 50, 82 55 C76 57, 70 55, 70 55"/>
+  <path class="draw-stroke" d="M92 55 C92 50, 92 45, 94 44 C96 43, 99 45, 101 46"/>
+  <path class="draw-stroke" d="M106 45 L107 55"/>
+  <path class="draw-stroke" d="M106 39 L107 40"/>
+  <path class="draw-stroke" d="M114 55 C114 50, 115 45, 119 45 C123 45, 124 51, 125 55"/>
+  <path class="draw-stroke" d="M139 46 C134 44, 130 48, 130 52 C131 56, 137 56, 140 50 C141 42, 141 33, 142 30"/>
+  <path class="draw-stroke" d="M140 50 L142 56"/>
+  <path class="draw-stroke" d="M156 46 C151 44, 147 48, 147 52 C147 56, 153 56, 156 51 L158 56"/>
+  <path class="draw-stroke" d="M164 55 C164 50, 164 45, 166 44 C168 43, 171 45, 173 46"/>
+  <path class="draw-stroke" d="M193 46 C188 45, 185 48, 189 50 C193 52, 195 55, 190 56 C187 56, 185 55, 184 54"/>
+  <path class="draw-stroke" d="M201 45 L202 55"/>
+  <path class="draw-stroke" d="M201 39 L202 40"/>
+  <path class="draw-stroke" d="M209 55 C209 50, 210 45, 214 45 C218 45, 219 51, 220 55"/>
+  <path class="draw-stroke" d="M236 45 L236 65"/>
+  <path class="draw-stroke" d="M236 47 C242 43, 248 46, 247 51 C246 55, 240 56, 236 53"/>
+  <path class="draw-stroke" d="M253 55 C253 50, 253 45, 255 44 C257 43, 260 45, 262 46"/>
+  <path class="draw-stroke" d="M267 45 L268 55"/>
+  <path class="draw-stroke" d="M267 39 L268 40"/>
+  <path class="draw-stroke" d="M281 46 C276 45, 273 48, 277 50 C281 52, 283 55, 278 56 C275 56, 273 55, 272 54"/>
+  <path class="draw-stroke" d="M296 46 C291 44, 287 48, 287 52 C287 56, 293 56, 296 51 L298 56"/>
+  <path class="draw-stroke" d="M311 46 C306 45, 303 48, 307 50 C311 52, 313 55, 308 56 C305 56, 303 55, 302 54"/>
+  <path class="draw-stroke" d="M318 54 L316 60"/>
+  <path class="draw-stroke" d="M74 80 C74 88, 74 98, 75 104 C79 107, 85 104, 85 99 C85 95, 79 94, 75 97"/>
+  <path class="draw-stroke" d="M98 96 C93 94, 89 98, 89 102 C89 106, 95 106, 98 101 L100 106"/>
+  <path class="draw-stroke" d="M106 95 L107 105"/>
+  <path class="draw-stroke" d="M106 89 L107 90"/>
+  <path class="draw-stroke" d="M114 80 C114 89, 114 99, 116 105"/>
+  <path class="draw-stroke" d="M129 96 C124 94, 120 98, 120 102 C120 106, 126 106, 129 101 L131 106"/>
+  <path class="draw-stroke" d="M137 105 C137 100, 137 95, 139 94 C141 93, 144 95, 146 96"/>
+  <path class="draw-stroke" d="M162 80 C162 89, 162 99, 163 105"/>
+  <path class="draw-stroke" d="M163 97 C166 94, 171 94, 172 99 L173 105"/>
+  <path class="draw-stroke" d="M186 96 C181 94, 177 98, 177 102 C177 106, 183 106, 186 101 L188 106"/>
+  <path class="draw-stroke" d="M200 96 C195 95, 192 98, 196 100 C200 102, 202 105, 197 106 C194 106, 192 105, 191 104"/>
+  <path class="draw-stroke" d="M209 84 L210 105"/>
+  <path class="draw-stroke" d="M205 92 L214 92"/>
+  <path class="draw-stroke" d="M226 96 C221 94, 217 98, 217 102 C217 106, 223 106, 226 101 L228 106"/>
+  <path class="draw-stroke" d="M243 101 C248 101, 252 98, 251 95 C250 93, 244 94, 243 98 C242 102, 246 106, 252 105"/>
+  <path class="draw-stroke" d="M258 80 C258 89, 258 99, 260 105"/>
+  <path class="draw-stroke" d="M282 96 C277 94, 273 98, 273 102 C273 106, 279 106, 282 101 L284 106"/>
+  <path class="draw-stroke" d="M290 80 C290 89, 290 99, 292 105"/>
+  <path class="draw-stroke" d="M299 80 C299 88, 299 98, 300 104 C304 107, 310 104, 310 99 C310 95, 304 94, 300 97"/>
+  <path class="draw-stroke" d="M323 96 C318 94, 314 98, 314 102 C314 106, 320 106, 323 101 L325 106"/>
+  <path class="draw-stroke" d="M134 156 L149 156"/>
+  <path class="draw-stroke" d="M164 138 L162 164"/>
+  <path class="draw-stroke" d="M160 140 C173 136, 184 142, 183 153 C182 162, 169 165, 160 162"/>
+  <path class="draw-stroke" d="M190 153 L191 163"/>
+  <path class="draw-stroke" d="M190 147 L191 148"/>
+  <path class="draw-stroke" d="M197 159 C202 159, 206 156, 205 153 C204 151, 198 152, 197 156 C196 160, 200 164, 206 163"/>
+  <path class="draw-stroke" d="M218 153 C213 152, 210 156, 211 160 C212 163, 217 163, 219 157 C220 154, 219 163, 218 171 C217 176, 212 176, 210 172"/>
+  <path class="draw-stroke" d="M227 154 C223 156, 223 162, 228 163 C232 163, 235 158, 232 154 C230 152, 228 153, 227 154"/>
+  <path class="draw-stroke" d="M259 162 C254 158, 247 151, 247 146 C247 142, 253 141, 255 145 C257 149, 246 156, 246 161 C246 164, 252 165, 257 160 C259 158, 262 154, 263 152"/>
+  <path class="draw-stroke" d="M290 143 C283 139, 274 142, 271 150 C269 158, 274 164, 283 164 C288 164, 291 161, 293 159"/>
+  <path class="draw-stroke" d="M306 154 C301 152, 297 155, 297 160 C297 164, 303 164, 306 159 L308 164"/>
+  <path class="draw-stroke" d="M314 163 C314 158, 314 153, 316 152 C318 151, 321 153, 323 154"/>
+  <path class="draw-stroke" d="M329 139 C329 148, 329 158, 331 163"/>
+  <path class="draw-stroke" d="M344 154 C339 152, 335 155, 335 160 C335 164, 341 164, 344 159 L346 164"/>
+</svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloque 13: Carrusel Horizontal #2 -->
+      <div class="h-carousel-wrap" data-carousel="c2">
+        <div class="h-carousel-track" id="track-c2"></div>
+        <div class="carousel-hint-arrows">
+          <button class="car-arrow-btn" onclick="window.WeddingSite.nudgeCarousel('c2', 360)" aria-label="Anterior">&#8249;</button>
+          <button class="car-arrow-btn" onclick="window.WeddingSite.nudgeCarousel('c2', -360)" aria-label="Siguiente">&#8250;</button>
+        </div>
+      </div>
+
+      <!-- Bloque 14: Clima y consejos prácticos -->
+      <div class="ed-grid">
+        <div class="col-center-4 body-stack reveal-on-scroll">
+          <p class="body-para">Mediados de octubre en la ribera del Túria regala tardes soleadas muy agradables (22 °C) y noches más frescas al aire libre (15 °C), así que os recomendamos traer una chaqueta ligera o chal y calzado cómodo para el jardín y los empedrados.</p>
+          <p class="body-para">Si cambian vuestros planes de viaje, intolerancias alimentarias o queréis reservar plaza en el autobús lanzadera más adelante, podéis volver a esta página o escribirnos directamente.</p>
+        </div>
+      </div>
+
+      <!-- Bloque 16: Cierre editorial y tarjetón -->
+      <div class="ed-grid row-gap-lg">
+        <div class="col-wide-6 reveal-on-scroll">
+          <p class="lead-para">Gracias por acompañarnos en cada etapa desde nuestras primeras tardes en València hasta este día tan especial en Riba-roja de Túria. Qué ganas de alzar la copa con vosotros el viernes en la preboda y cerrar la pista el sábado de madrugada.</p>
+        </div>
+        <div class="col-margin-right figure-frame reveal-on-scroll" style="margin-top:-140px;">
+          <img style="aspect-ratio:1/1;object-fit:cover;" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_stationery.jpg" alt="Invitación impresa en papel artesanal de algodón con sello de lacre" onclick="window.WeddingSite.openLightbox(this.src, 'Papelería artesanal en algodón &middot; Confirmar antes del 31 de agosto de 2027')" />
+          <p class="margin-note" style="margin-top:10px;"><em>Folio IV:</em> <button class="inline-link" onclick="window.WeddingSite.openRsvp()">Confirma tu asistencia</button> o escríbenos a boda@diegoycarla.es.</p>
+        </div>
+      </div>
+
+      <!-- Bloque 17: Confirmación de asistencia integrada y pie de página -->
+      <div class="studio-end-zone" id="rsvpSection">
+        <div class="ed-grid row-gap-lg">
+          <div class="col-wide-6 reveal-on-scroll">
+            <div class="rsvp-folio-card" id="inlineRsvpMount" aria-label="Formulario de confirmación RSVP"></div>
+          </div>
+        </div>
+
+        <footer class="wedding-closing-footer reveal-on-scroll" aria-label="Pie de invitación">
+          <div class="wedding-footer-inner">
+            <span class="wedding-footer-eyebrow">Nos vemos entre naranjos &middot; 15&ndash;17 de octubre de 2027</span>
+
+            <h2 class="wedding-footer-headline">
+              Traed zapatos cómodos para bailar, algo de abrigo para la noche y ganas de recena a medianoche.
+            </h2>
+
+            <p class="wedding-footer-note">
+              De aquel primer café en El Carmen a los jardines de Riba-roja de Túria&mdash;gracias por cruzar carreteras, trenes y vuelos para celebrar nuestra fiesta más bonita. Con todo nuestro cariño, <em>Diego &amp; Carla</em> (y Coco, vigilando nuestro piso en Ruzafa).
+            </p>
+
+            <div class="wedding-footer-details">
+              <div class="wedding-footer-col">
+                <span class="wedding-footer-col-label">El Fin de Semana</span>
+                <p><strong>Masía del Túria</strong><br />Camí de la Vallesa, Riba-roja de Túria</p>
+                <p><em>Vie 19:30</em> &middot; Preboda, vermú y tapas</p>
+                <p><em>Sáb 17:30</em> &middot; Ceremonia, cóctel, cena y DJ</p>
+                <p><em>Dom 11:30</em> &middot; Esmorzaret de despedida</p>
+              </div>
+
+              <div class="wedding-footer-col">
+                <span class="wedding-footer-col-label">Detalles y Logística</span>
+                <p><em>Viernes:</em> Arreglo informal y cómodo</p>
+                <p><em>Sábado:</em> Boda de tarde-noche (tacón ancho o cuña recomendado para el jardín)</p>
+                <p><em>Código Hotel:</em> DIEGOCARLA27 (hasta 15 ago)</p>
+                <p><em>Contacto:</em> boda@diegoycarla.es</p>
+              </div>
+
+              <div class="wedding-footer-col">
+                <span class="wedding-footer-col-label">Explorar y Guardar</span>
+                <button type="button" class="wedding-footer-link" onclick="window.WeddingSite.toggleAbout()">Nuestra Historia &#8599;</button>
+                <button type="button" class="wedding-footer-link" onclick="window.WeddingSite.switchChapter('photographs')">II. Carrete Preboda &#8599;</button>
+                <button type="button" class="wedding-footer-link" onclick="window.WeddingSite.switchChapter('editions')">III. Programa Fin de Semana &#8599;</button>
+                <button type="button" class="wedding-footer-link" onclick="window.WeddingSite.switchChapter('interiors')">IV. Masía, Buses y Viaje &#8599;</button>
+                <button type="button" class="wedding-footer-link" onclick="window.WeddingSite.downloadIcs()">Añadir al Calendario (.ics) &#8599;</button>
+              </div>
+            </div>
+
+            <div class="wedding-footer-bottom">
+              <span>Diego &amp; Carla &middot; 16 &middot; X &middot; 2027 &middot; Riba-roja de Túria, València</span>
+              <button type="button" class="wedding-footer-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Volver arriba &uarr;</button>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ==================== CAPÍTULO II: PREBODA ==================== -->
+    <section id="view-photographs" class="chapter-view">
+      <div class="mosaic-filter-bar" id="mosaicFilters" role="tablist" aria-label="Filtrar fotos de preboda">
+        <button type="button" class="mosaic-filter-pill active" data-tag="all">Todo el carrete (9)</button>
+        <button type="button" class="mosaic-filter-pill" data-tag="turia">Riba-roja &amp; Túria</button>
+        <button type="button" class="mosaic-filter-pill" data-tag="viajes">Otoño &amp; Viajes</button>
+        <button type="button" class="mosaic-filter-pill" data-tag="detalles">Anillos &amp; Papel</button>
+      </div>
+      <div class="photo-mosaic" id="photoMosaic"></div>
+      <div class="footer-monogram-zone">
+        <div class="footer-monogram-box" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba">
+          <svg viewBox="0 0 257 426" fill="currentColor" fill-rule="evenodd" aria-label="Sello Diego y Carla Riba-roja">
+  <path d="M128.5 8 C192 8 242 54 242 114 C242 174 192 220 128.5 220 C65 220 15 174 15 114 C15 54 65 8 128.5 8 Z M128.5 24 C80 24 44 62 44 114 C44 166 80 204 128.5 204 C177 204 213 166 213 114 C213 62 177 24 128.5 24 Z"/>
+  <text x="128.5" y="108" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-size="15" font-style="italic" fill="currentColor" letter-spacing="0.4">Riba-roja</text>
+  <text x="128.5" y="130" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-size="12" fill="currentColor" letter-spacing="1.6">16 · X · 2027</text>
+  <g transform="translate(128.5 322) rotate(-90)">
+    <text x="0" y="42" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-weight="400" font-size="146" fill="currentColor" letter-spacing="-4">D<tspan font-style="italic" font-size="112">&amp;</tspan>C</text>
+  </g>
+</svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CAPÍTULO III: FIN DE SEMANA ==================== -->
+    <section id="view-editions" class="chapter-view">
+      <div class="editions-top-strip" id="editionsStripWrap">
+        <div class="editions-track" id="editionsTrack"></div>
+      </div>
+      <div class="weekend-ics-strip">
+        <span>Guía de Invitados y Horarios &middot; Pulsa cualquier ficha para ver los detalles</span>
+        <div style="display:flex;gap:16px;">
+          <button type="button" class="arrow-cta" onclick="window.WeddingSite.downloadIcs()">Descargar Calendario .ICS <span class="arr">&#8599;</span></button>
+          <button type="button" class="arrow-cta" onclick="window.WeddingSite.openRsvp()">Abrir Pase RSVP <span class="arr">&#8599;</span></button>
+        </div>
+      </div>
+      <div class="archive-index" id="archiveIndex"></div>
+      <div class="footer-monogram-zone">
+        <div class="footer-monogram-box" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba">
+          <svg viewBox="0 0 257 426" fill="currentColor" fill-rule="evenodd" aria-label="Sello Diego y Carla Riba-roja">
+  <path d="M128.5 8 C192 8 242 54 242 114 C242 174 192 220 128.5 220 C65 220 15 174 15 114 C15 54 65 8 128.5 8 Z M128.5 24 C80 24 44 62 44 114 C44 166 80 204 128.5 204 C177 204 213 166 213 114 C213 62 177 24 128.5 24 Z"/>
+  <text x="128.5" y="108" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-size="15" font-style="italic" fill="currentColor" letter-spacing="0.4">Riba-roja</text>
+  <text x="128.5" y="130" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-size="12" fill="currentColor" letter-spacing="1.6">16 · X · 2027</text>
+  <g transform="translate(128.5 322) rotate(-90)">
+    <text x="0" y="42" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-weight="400" font-size="146" fill="currentColor" letter-spacing="-4">D<tspan font-style="italic" font-size="112">&amp;</tspan>C</text>
+  </g>
+</svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CAPÍTULO IV: MASÍA & VIAJE ==================== -->
+    <section id="view-interiors" class="chapter-view">
+      <div class="interiors-split">
+        <div class="interiors-left-photos" id="interiorsPhotos"></div>
+        <div class="interiors-right-dossiers" id="interiorsDossiers"></div>
+      </div>
+      <div class="footer-monogram-zone">
+        <div class="footer-monogram-box" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba">
+          <svg viewBox="0 0 257 426" fill="currentColor" fill-rule="evenodd" aria-label="Sello Diego y Carla Riba-roja">
+  <path d="M128.5 8 C192 8 242 54 242 114 C242 174 192 220 128.5 220 C65 220 15 174 15 114 C15 54 65 8 128.5 8 Z M128.5 24 C80 24 44 62 44 114 C44 166 80 204 128.5 204 C177 204 213 166 213 114 C213 62 177 24 128.5 24 Z"/>
+  <text x="128.5" y="108" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-size="15" font-style="italic" fill="currentColor" letter-spacing="0.4">Riba-roja</text>
+  <text x="128.5" y="130" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-size="12" fill="currentColor" letter-spacing="1.6">16 · X · 2027</text>
+  <g transform="translate(128.5 322) rotate(-90)">
+    <text x="0" y="42" text-anchor="middle" font-family="'EB Garamond', Georgia, serif" font-weight="400" font-size="146" fill="currentColor" letter-spacing="-4">D<tspan font-style="italic" font-size="112">&amp;</tspan>C</text>
+  </g>
+</svg>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-left">
+      <button type="button" class="footer-ch-link active" data-chapter="studio">I. Invitación</button>
+      <span>&middot;</span>
+      <button type="button" class="footer-ch-link" data-chapter="photographs">II. Preboda</button>
+      <span>&middot;</span>
+      <button type="button" class="footer-ch-link" data-chapter="editions">III. Fin de Semana</button>
+      <span>&middot;</span>
+      <button type="button" class="footer-ch-link" data-chapter="interiors">IV. Masía &amp; Viaje</button>
+    </div>
+    <div class="footer-center">
+      <div class="footer-center-links">
+        <button type="button" onclick="window.WeddingSite.toggleAbout()">Nuestra Historia</button>
+        <span>&middot;</span>
+        <button type="button" onclick="window.WeddingSite.openRsvp()">Confirmar</button>
+        <span>&middot;</span>
+        <button type="button" onclick="window.WeddingSite.downloadIcs()">Calendario (.ics)</button>
+      </div>
+      <span>Diego &amp; Carla &middot; Riba-roja de Túria 2027</span>
+    </div>
+    <div class="footer-right">
+      <span>Masía del Túria &middot; 16 &middot; X &middot; 2027</span>
+    </div>
+  </footer>
+
+  <!-- MODAL LIGHTBOX -->
+  <div id="lightboxModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <button class="modal-close-corner" onclick="window.WeddingSite.closeModals()">Cerrar &times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_hero.jpg" alt="Vista ampliada" />
+      <p id="lightboxCap" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- MODAL EDITORIAL / HORARIOS / RSVP -->
+  <div id="articleModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <button class="modal-close-corner" onclick="window.WeddingSite.closeModals()">Cerrar &times;</button>
+    <div class="article-sheet" id="articleSheetBody"></div>
+  </div>
+
+  <script>
+  (() => {
+    const DATA = {"imgs": {"prewed_hero": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_hero.jpg", "prewed_walk": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_walk.jpg", "prewed_kyoto": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_kyoto.jpg", "prewed_hands": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_hands.jpg", "prewed_aperitivo": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_aperitivo.jpg", "prewed_loggia": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_loggia.jpg", "prewed_stationery": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_stationery.jpg", "poster_ravello": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/poster_ravello.jpg", "cutout_folio": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/cutout_folio.jpg", "cutout_amphora": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/cutout_amphora.jpg", "cutout_coupe": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/cutout_coupe.jpg", "cutout_compass": "https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/cutout_compass.jpg"}, "chapters": [{"id": "studio", "roman": "I.", "label": "Invitación", "full": "I. Invitación"}, {"id": "photographs", "roman": "II.", "label": "Preboda", "full": "II. Preboda"}, {"id": "editions", "roman": "III.", "label": "Fin de Semana", "full": "III. Fin de Semana"}, {"id": "interiors", "roman": "IV.", "label": "Masía & Viaje", "full": "IV. Masía & Viaje"}], "carousel1": [{"key": "prewed_walk", "w": 466, "caption": "Paseo al atardecer entre piedra y cipreses, Riba-roja", "meta": "Kodak Portra 400 \u00b7 Carrete Preboda 01"}, {"key": "prewed_aperitivo", "w": 560, "caption": "Vermú, aceitunas e higos en el claustro \u2014 avance de la preboda", "meta": "Patio de la Masía del Túria \u00b7 Viernes 19:30"}, {"key": "prewed_hands", "w": 540, "caption": "Manzanilla, sol de tarde y nuestro sí", "meta": "Riba-roja de Túria \u00b7 Sesión Preboda"}, {"key": "prewed_kyoto", "w": 434, "caption": "Café para llevar en nuestra escapada de otoño", "meta": "Archivo de Viajes \u00b7 Otoño"}, {"key": "prewed_loggia", "w": 456, "caption": "Donde celebraremos la ceremonia y la cena", "meta": "Sáb 16 Oct \u00b7 17:30 CEST"}, {"key": "prewed_stationery", "w": 540, "caption": "Papelería en algodón artesanal y sello de lacre verde oliva", "meta": "Invitación Impresa \u00b7 Junio 2027"}], "carousel2": [{"key": "prewed_stationery", "w": 520, "caption": "Cinta de lino crudo y lacre botánico", "meta": "Estudio de Papelería \u00b7 01"}, {"key": "prewed_hero", "w": 440, "caption": "Café de domingo bajo los olivos del Túria", "meta": "Retrato Preboda \u00b7 04"}, {"key": "prewed_aperitivo", "w": 540, "caption": "Mesa de vermú y tapas para daros la bienvenida", "meta": "Preboda del Viernes \u00b7 19:30"}, {"key": "prewed_walk", "w": 450, "caption": "Caminando entre limoneros antes de caer el sol", "meta": "Jardines de la Masía \u00b7 07"}, {"key": "prewed_hands", "w": 560, "caption": "Anillo de compromiso y sobre artesanal", "meta": "Detalle Preboda \u00b7 09"}, {"key": "prewed_kyoto", "w": 446, "caption": "Hojas de otoño y librerías durante nuestro viaje", "meta": "Escapada de Otoño"}, {"key": "prewed_loggia", "w": 470, "caption": "Pérgola e invernadero antes de montar las mesas", "meta": "Invernadero del Túria \u00b7 12"}], "photographs": [{"col": 0, "tag": "turia", "key": "prewed_walk", "title": "Arcos de Piedra y Cipreses", "loc": "Riba-roja de Túria \u00b7 Preboda"}, {"col": 0, "tag": "viajes", "key": "prewed_kyoto", "title": "Café y Librerías de Otoño", "loc": "Recuerdo de Viaje \u00b7 Diego y Carla"}, {"col": 0, "tag": "detalles", "key": "prewed_stationery", "title": "Algodón Artesanal y Sello de Lacre", "loc": "Papelería de Boda \u00b7 València"}, {"col": 1, "tag": "turia", "key": "prewed_hero", "title": "Café Bajo la Sombra del Olivo", "loc": "Masía del Túria \u00b7 Preboda"}, {"col": 1, "tag": "turia", "key": "prewed_loggia", "title": "La Pérgola Antes de los Votos", "loc": "Invernadero de la Masía"}, {"col": 1, "tag": "detalles", "key": "prewed_hands", "title": "Luz de Tarde y Alianza", "loc": "Sesión de Compromiso \u00b7 2026"}, {"col": 2, "tag": "detalles", "key": "prewed_aperitivo", "title": "Mesa de Vermú y Tapas", "loc": "Avance de Preboda \u00b7 Viernes"}, {"col": 2, "tag": "turia", "key": "prewed_walk", "title": "Tinajas y Piedra Cálida", "loc": "Camino del Naranjal"}, {"col": 2, "tag": "viajes", "key": "prewed_kyoto", "title": "Ocho Otoños Juntos", "loc": "De València al Túria \u00b7 Carrete II"}], "editionsTop": [{"roman": "I. Viernes \u00b7 15 Oct", "title": "Preboda: Vermú, Cañas y Tapas Valencianas", "key": "prewed_aperitivo", "summary": "De 19:30 a 23:00 \u2014 Empezamos el fin de semana de forma relajada con cerveza bien fría, vermú casero, cocas saladas, clóchinas y música acústica para presentaros entre todos.", "cta": "Detalles de la Preboda", "detail": "Vestimenta: Arreglo informal y cómodo. Nos vemos a partir de las 19:30 en el patio de piedra de la Masía (a 15 min de València centro o en Metrovalencia L9 hasta Riba-roja)."}, {"roman": "II. Sábado \u00b7 16 Oct", "title": "Ceremonia, Cóctel, Cena y Barra Libre", "key": "prewed_loggia", "summary": "Los autobuses salen de València a las 16:30; música de recepción a las 17:00 y ceremonia civil a las 17:30. Después: cóctel largo con jamón al corte, cena en el invernadero y fiesta hasta las 04:30.", "cta": "Orden del Día", "detail": "Vestimenta: Boda de tarde-noche (vestido largo o midi, traje oscuro o en tonos tierra/olivo; aconsejamos tacón ancho o cuña para el jardín). Ceremonia sin móviles \u2014 guardad las pantallas y disfrutad el momento."}, {"roman": "III. Domingo \u00b7 17 Oct", "title": "Esmorzaret de Despedida en el Naranjal", "key": "prewed_hands", "summary": "De 11:30 a 14:30 \u2014 Recuperamos fuerzas a la valenciana: tostadas con tomate de la huerta, horchata fresca con fartons, coca de llanda y café antes de las vueltas en AVE o avión.", "cta": "Almuerzo y Regresos", "detail": "Pasaos a la hora que os despertéis antes de ir a la estación de Joaquín Sorolla o al aeropuerto de Manises (VLC)."}], "articles": [{"cat": "Autobuses", "pub": "Lanzaderas:", "title": "Buses Privados desde València Centro y Riba-roja", "key": "prewed_walk", "year": "Sáb 16 Oct", "excerpt": "Autobuses de ida a las 16:30 desde Plaza de España y Mestalla (València), con parada en el hotel de Riba-roja. Dos regresos de madrugada a las 01:30 y a las 04:00 para que nadie tenga que conducir."}, {"cat": "Tren y Avión", "pub": "AVE y VLC:", "title": "Joaquín Sorolla a 20 min y Aeropuerto de Manises a 15 min", "key": "prewed_loggia", "year": "Conexiones", "excerpt": "Si venís de Madrid, Barcelona o Sevilla, el AVE os deja en València Joaquín Sorolla (1h 50m desde Atocha). El aeropuerto de València (Manises) está a solo 15 minutos en taxi de la masía."}, {"cat": "Alojamiento", "pub": "Código DIEGOCARLA27:", "title": "Bloqueo de Habitaciones en València y Riba-roja", "key": "prewed_stationery", "year": "Hasta 15 Ago", "excerpt": "Hemos reservado cupos con tarifa especial tanto en hoteles céntricos de València (junto a la salida de los buses) como en alojamientos rurales de Riba-roja de Túria hasta el 15 de agosto de 2027."}, {"cat": "Vestimenta", "pub": "Boda de Tarde:", "title": "Tonos Tierra, Olivo y Oscuros · Tacón Cómodo", "key": "prewed_hero", "year": "15\u00b0C Noche", "excerpt": "Traje o vestido largo/midi en colores otoñales o clásicos. La ceremonia y el cóctel son sobre césped y piedra antigua: evitad tacón de aguja fino y traed algo de abrigo para la madrugada."}, {"cat": "Ceremonia", "pub": "Sin Pantallas:", "title": "Disfrutad el Momento Sin Móviles en la Ceremonia", "key": "prewed_hands", "year": "Sáb 17:30", "excerpt": "Nuestro equipo de fotografía y vídeo documentará cada abrazo en 35mm y digital para compartirlo con todos después; durante la ceremonia civil os pedimos dejar los teléfonos guardados."}, {"cat": "Gastronomía", "pub": "Mesa Valenciana:", "title": "Cóctel Largo, Arroces en Directo y Recena", "key": "prewed_aperitivo", "year": "Producto Local", "excerpt": "Jamón ibérico al corte, estación de quesos artesanos, fideuà y arroz del senyoret, Agua de Valencia, cena ligera de temporada en el invernadero y recena de mini burgers y churros a las 02:30."}, {"cat": "Riba-roja", "pub": "Escapada:", "title": "Parc Natural del Túria, el Castell y la Huerta", "key": "prewed_kyoto", "year": "Guía Local", "excerpt": "Si os quedáis el fin de semana, pasead por la senda fluvial del Parc Natural del Túria, visitad el Castell de Riba-roja y disfrutad del arroz en El Palmar o la Malvarrosa el domingo."}, {"cat": "Lista de Boda", "pub": "Nuestro Viaje:", "title": "Vuestra Presencia es el Mejor Regalo", "key": "poster_ravello", "year": "Luna de Miel", "excerpt": "Lo más importante es celebrar juntos en València. Para quienes nos preguntáis por un detalle, hemos preparado un fondo para nuestra luna de miel cuyas notas están en Masía & Viaje."}, {"cat": "Confirmación", "pub": "Antes 31 Ago:", "title": "Sella tu Pase de Invitado y Reserva tu Bus", "key": "prewed_hero", "year": "RSVP", "excerpt": "Pulsa Confirmar arriba o rellena el formulario al final de la página principal para indicar asistencia, alergias, elección de menú, plaza en el autobús y una canción imprescindible para el DJ."}], "interiors": [{"id": "ceremonia-turia", "title": "La Ceremonia \u00b7 Pérgola del Túria", "roomKey": "prewed_loggia", "roomCaption": "Jardín Histórico y Pérgola \u2014 Sáb 16 Oct \u00b7 17:30 CEST", "desc": "Celebraremos una ceremonia civil al aire libre rodeados de cipreses, olivos centenarios y piedra valenciana, con palabras de nuestros amigos y hermanos y lluvia de hojas de olivo al terminar.", "obj1": "cutout_compass", "obj1Label": "39\u00b032'51\"N 0\u00b034'06\"O \u00b7 Riba-roja de Túria", "obj2": "cutout_amphora", "obj2Label": "Jardín de Olivos, Naranjos y Cipreses", "notes": "Llegada de buses: 17:00 \u00b7 Inicio de ceremonia: 17:30 \u00b7 Cóctel en el jardín: 18:45 \u00b7 Acceso plano y adaptado por paseo empedrado.", "kind": "info"}, {"id": "invernadero-fiesta", "title": "Cóctel, Cena y Barra Libre \u00b7 El Invernadero", "roomKey": "prewed_aperitivo", "roomCaption": "Cóctel al aire libre, banquete y fiesta hasta las 04:30", "desc": "Empezamos con un cóctel largo en el jardín con jamón al corte, arroces y música en directo. Después pasamos al invernadero de cristal para la cena y abrimos la barra libre con DJ, photocall 35mm y recena a las 02:30.", "obj1": "cutout_coupe", "obj1Label": "Agua de Valencia, Vermú y Cava Valenciano", "obj2": "cutout_folio", "obj2Label": "Menú de Lonja y Huerta (con opción vegana/sin gluten)", "notes": "Destacados: Cortador de jamón ibérico, fideuà en directo, lubina de lonja o carrillera, tarta artesanal, barra libre 4,5h y recena caliente.", "kind": "info"}, {"id": "alojamiento-buses", "title": "Hoteles, Autobuses y Regalo \u00b7 DIEGOCARLA27", "roomKey": "prewed_walk", "roomCaption": "Lanzaderas desde València Centro y Alojamiento", "desc": "Recomendamos alojarse en València centro (salida directa de nuestros autobuses lanzadera a las 16:30) o en los hoteles rurales de Riba-roja. Para quienes queréis tener un detalle con nuestro viaje de novios: ES48 0049 1500 0512 3456 7890.", "obj1": "cutout_folio", "obj1Label": "Tarifas especiales hasta el 15 de agosto de 2027", "obj2": "cutout_compass", "obj2Label": "Buses vuelta: 01:30 y 04:00 (València y Riba-roja)", "notes": "Hotel València Centro (15 hab. · 145€/noche) · Posada del Túria en Riba-roja (12 hab. · 120€/noche) · Dudas: boda@diegoycarla.es.", "kind": "copycode"}, {"id": "vestimenta-paleta", "title": "Vestimenta \u00b7 Paleta Tierra y Olivo", "roomKey": "prewed_stationery", "roomCaption": "Boda de Tarde-Noche \u00b7 Otoño Mediterráneo", "desc": "Sin protocolos rígidos: os animamos a vestir tonos cálidos inspirados en la huerta y la piedra—arena, terracota, verde oliva, burdeos o negro clásico. Evitad blanco o marfil, y recordad calzado cómodo para el jardín.", "obj1": "cutout_amphora", "obj1Label": "Tejidos fluidos, lino, seda o sastrería ligera", "obj2": "cutout_coupe", "obj2Label": "Tacón ancho, cuña o zapato plano para empedrado", "notes": "Previsión octubre en Riba-roja: 22\u00b0C soleados por la tarde y 15\u00b0C de madrugada \u2014 traed chaqueta o chal para la barra libre.", "kind": "swatches"}]};
+    const isThumb = new URLSearchParams(location.search).get('thumb') === '1';
+
+    let currentChapter = 'studio';
+    let aboutOpen = false;
+    let rafId = null;
+
+    const introCurtain = document.getElementById('introCurtain');
+    const heroWordmark = document.getElementById('heroWordmark');
+    const introBioText = document.getElementById('introBioText');
+    const aboutOverlay = document.getElementById('aboutOverlay');
+    const chapterStage = document.getElementById('chapterStage');
+    const navMatrix = document.getElementById('navMatrix');
+
+    // =========================================================================
+    // 1. CHARACTER-BY-CHARACTER INTRO REVEAL & COUPLE SIGNATURE DRAW
+    // =========================================================================
+    function buildIntroChars() {
+      const lines = (introBioText.dataset.lines || '').split('|');
+      introBioText.innerHTML = '';
+      let idx = 0;
+      lines.forEach(line => {
+        const wrap = document.createElement('span');
+        wrap.style.display = 'block';
+        Array.from(line).forEach(ch => {
+          const s = document.createElement('span');
+          s.className = 'char-reveal';
+          s.textContent = ch === ' ' ? '\u00a0' : ch;
+          s.style.transitionDelay = (420 + idx * 14) + 'ms';
+          wrap.appendChild(s);
+          idx++;
+        });
+        introBioText.appendChild(wrap);
+      });
+    }
+
+    function animateSignature(container, delayMs, stepMs = 15, dur = 0.50) {
+      if (!container) return;
+      const paths = container.querySelectorAll('path');
+      paths.forEach((p, i) => {
+        const len = p.getTotalLength ? p.getTotalLength() : 120;
+        p.style.strokeDasharray = len;
+        p.style.strokeDashoffset = len;
+        p.style.transition = 'none';
+        requestAnimationFrame(() => {
+          setTimeout(() => {
+            p.style.transition = `stroke-dashoffset ${dur}s cubic-bezier(0.22, 1, 0.36, 1)`;
+            p.style.strokeDashoffset = '0';
+          }, delayMs + i * stepMs);
+        });
+      });
+    }
+
+    buildIntroChars();
+
+    if (isThumb) {
+      document.body.classList.add('thumb-mode');
+      introCurtain.classList.add('settled');
+      document.querySelectorAll('#quoteSvgBox path').forEach(p => {
+        p.style.strokeDashoffset = '0';
+      });
+    } else {
+      requestAnimationFrame(() => {
+        heroWordmark.classList.add('revealed');
+        introCurtain.classList.add('loaded');
+        document.querySelectorAll('#introBioText .char-reveal').forEach(el => el.classList.add('on'));
+        animateSignature(document.querySelector('.welcome-top-crest'), 320, 45, 0.55);
+        animateSignature(document.getElementById('welcomeMotifs'), 850, 28, 0.52);
+        animateSignature(document.getElementById('introSigWrap'), 1250, 15, 0.50);
+      });
+    }
+
+    introCurtain.addEventListener('click', () => {
+      window.scrollTo({ top: 260, behavior: 'smooth' });
+    });
+
+    introCurtain.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        window.scrollTo({ top: 260, behavior: 'smooth' });
+      }
+    });
+
+    // Live Countdown Ticker (Target: Sáb 16 Oct 2027 17:30 CEST)
+    const TARGET_TS = new Date('2027-10-16T17:30:00+02:00').getTime();
+    function tickCountdown() {
+      const diff = Math.max(0, TARGET_TS - Date.now());
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      document.getElementById('cdDays').textContent = String(d);
+      document.getElementById('cdHours').textContent = String(h).padStart(2, '0');
+      document.getElementById('cdMin').textContent = String(m).padStart(2, '0');
+    }
+    tickCountdown();
+    if (!isThumb) setInterval(tickCountdown, 15000);
+
+    // Inline Story Chronology Toggle
+    document.querySelectorAll('.chron-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const row = btn.closest('.chron-row');
+        const opening = !row.classList.contains('open');
+        document.querySelectorAll('.chron-row').forEach(r => {
+          r.classList.remove('open');
+          r.querySelector('.chron-btn span:last-child').textContent = '+';
+        });
+        if (opening) {
+          row.classList.add('open');
+          btn.querySelector('span:last-child').innerHTML = '&minus;';
+        }
+      });
+    });
+
+    // =========================================================================
+    // 2. SCROLL-SCRUBBED HERO-TO-HEADER MORPH & BLUR CURTAIN
+    // =========================================================================
+    function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
+    function smoothstep(e0, e1, x) {
+      const t = clamp((x - e0) / (e1 - e0), 0, 1);
+      return t * t * (3 - 2 * t);
+    }
+
+    function updateScrollChrome() {
+      if (isThumb || currentChapter !== 'studio') return;
+      const y = window.scrollY;
+      const bioBox = document.getElementById('introBioBox');
+      if (y > 4) {
+        heroWordmark.classList.add('scrubbing');
+      } else {
+        heroWordmark.classList.remove('scrubbing');
+      }
+      const p = clamp(y / 220, 0, 1);
+      const wordOp = 1 - clamp(y / 145, 0, 1);
+
+      introCurtain.style.opacity = (1 - smoothstep(90, 210, y)).toFixed(3);
+      introCurtain.style.pointerEvents = p > 0.55 ? 'none' : 'auto';
+
+      if (y > 2) {
+        heroWordmark.style.opacity = wordOp.toFixed(3);
+        heroWordmark.style.transform = `translate3d(0, ${(p * 26).toFixed(1)}px, 0)`;
+        bioBox.style.opacity = wordOp.toFixed(3);
+        bioBox.style.transform = `translate3d(0, ${(p * 26).toFixed(1)}px, 0)`;
+      } else {
+        heroWordmark.style.opacity = '';
+        heroWordmark.style.transform = '';
+        bioBox.style.opacity = '';
+        bioBox.style.transform = '';
+      }
+    }
+
+    // =========================================================================
+    // 3. CHAPTER POPULATORS (CAROUSELS, MOSAIC, WEEKEND, VILLA & STAY)
+    // =========================================================================
+    const carouselStates = {};
+
+    function initPhotoCarousel(id, slides) {
+      const track = document.getElementById('track-' + id);
+      const wrap = track.parentElement;
+      const allSlides = [...slides, ...slides];
+      track.innerHTML = '';
+      allSlides.forEach(item => {
+        const div = document.createElement('div');
+        div.className = 'h-carousel-slide';
+        div.style.width = item.w + 'px';
+        const img = document.createElement('img');
+        img.src = DATA.imgs[item.key];
+        img.alt = item.caption;
+        if (item.key === 'prewed_hero' || item.key === 'prewed_walk' || item.key === 'prewed_kyoto') {
+          img.className = 'is-portrait-safe';
+        }
+        div.appendChild(img);
+        div.addEventListener('click', () => {
+          if (carouselStates[id].dragDist < 6) {
+            openLightbox(img.src, item.caption + ' — ' + item.meta);
+          }
+        });
+        track.appendChild(div);
+      });
+
+      const st = carouselStates[id] = {
+        offset: -420,
+        targetOffset: -420,
+        vel: 0,
+        dragging: false,
+        startX: 0,
+        lastX: 0,
+        dragDist: 0,
+        wrap,
+        track
+      };
+
+      wrap.addEventListener('pointerdown', e => {
+        if (e.target.closest('.car-arrow-btn')) return;
+        st.dragging = true;
+        st.dragDist = 0;
+        st.startX = e.clientX;
+        st.lastX = e.clientX;
+        wrap.classList.add('dragging');
+        wrap.setPointerCapture(e.pointerId);
+      });
+
+      wrap.addEventListener('pointermove', e => {
+        if (!st.dragging) return;
+        const dx = e.clientX - st.lastX;
+        st.lastX = e.clientX;
+        st.dragDist += Math.abs(dx);
+        st.targetOffset += dx;
+        st.vel = dx;
+      });
+
+      wrap.addEventListener('pointerup', () => {
+        if (!st.dragging) return;
+        st.dragging = false;
+        wrap.classList.remove('dragging');
+        st.targetOffset += st.vel * 8;
+      });
+
+      wrap.addEventListener('wheel', e => {
+        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
+          e.preventDefault();
+          st.targetOffset -= e.deltaX;
+        }
+      }, { passive: false });
+    }
+
+    initPhotoCarousel('c1', DATA.carousel1);
+    initPhotoCarousel('c2', DATA.carousel2);
+
+    // Chapter II: Pre-Wedding Roll Mosaic + Filter Bar
+    const mosaic = document.getElementById('photoMosaic');
+    [0, 1, 2].forEach(colIdx => {
+      const colEl = document.createElement('div');
+      colEl.className = 'mosaic-col mosaic-col-' + (colIdx + 1);
+      DATA.photographs.filter(p => p.col === colIdx).forEach(p => {
+        const card = document.createElement('div');
+        card.className = 'mosaic-item';
+        card.dataset.tag = p.tag;
+        const pSafe = (p.key === 'prewed_hero' || p.key === 'prewed_walk' || p.key === 'prewed_kyoto') ? 'is-portrait-safe' : '';
+        card.innerHTML = `<img class="${pSafe}" src="${DATA.imgs[p.key]}" alt="${p.title}" /><div class="mosaic-overlay"><div class="mosaic-title">${p.title}</div><div class="mosaic-loc">${p.loc}</div></div>`;
+        card.addEventListener('click', () => openLightbox(DATA.imgs[p.key], `${p.title} &middot; ${p.loc}`));
+        colEl.appendChild(card);
+      });
+      mosaic.appendChild(colEl);
+    });
+
+    document.querySelectorAll('.mosaic-filter-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        const tag = pill.dataset.tag;
+        document.querySelectorAll('.mosaic-filter-pill').forEach(p => p.classList.toggle('active', p === pill));
+        document.querySelectorAll('.mosaic-item').forEach(item => {
+          item.classList.toggle('is-filtered-out', tag !== 'all' && item.dataset.tag !== tag);
+        });
+      });
+    });
+
+    // Chapter III: Weekend Horizontal Strip & 3-Col Concierge Guide
+    const edTrack = document.getElementById('editionsTrack');
+    let edOffset = 0;
+    DATA.editionsTop.forEach(ed => {
+      const card = document.createElement('article');
+      card.className = 'edition-card';
+      card.innerHTML = `
+        <div class="edition-card-img"><img src="${DATA.imgs[ed.key]}" alt="${ed.title}" /></div>
+        <div class="edition-card-meta">
+          <div class="edition-roman">${ed.roman}</div>
+          <div class="edition-info">
+            <h3 class="edition-title">${ed.title}</h3>
+            <p class="edition-desc">${ed.summary}</p>
+            <button class="arrow-cta">${ed.cta} <span class="arr">&#8599;</span></button>
+          </div>
+        </div>
+      `;
+      card.querySelector('.edition-card-img').addEventListener('click', () => openEditionReader(ed));
+      card.querySelector('.arrow-cta').addEventListener('click', () => openEditionReader(ed));
+      edTrack.appendChild(card);
+    });
+
+    const edWrap = document.getElementById('editionsStripWrap');
+    let edDragging = false, edLast = 0;
+    edWrap.addEventListener('pointerdown', e => { edDragging = true; edLast = e.clientX; edWrap.classList.add('dragging'); });
+    window.addEventListener('pointermove', e => {
+      if (!edDragging) return;
+      edOffset = clamp(edOffset + (e.clientX - edLast), -620, 40);
+      edLast = e.clientX;
+      edTrack.style.transform = `translate3d(${edOffset}px, 0, 0)`;
+    });
+    window.addEventListener('pointerup', () => { edDragging = false; edWrap.classList.remove('dragging'); });
+
+    const archGrid = document.getElementById('archiveIndex');
+    DATA.articles.forEach((art, aIdx) => {
+      const card = document.createElement('article');
+      card.className = 'archive-row-card';
+      const pSafe = (art.key === 'prewed_hero' || art.key === 'prewed_walk' || art.key === 'prewed_kyoto') ? 'is-portrait-safe' : '';
+      card.innerHTML = `
+        <div class="archive-thumb"><img class="${pSafe}" src="${DATA.imgs[art.key]}" alt="${art.title}" /></div>
+        <div class="archive-copy">
+          <div>
+            <div class="archive-cat">${art.cat} &middot; ${art.year}</div>
+            <h4 class="archive-title">${art.pub}<br/>${art.title}</h4>
+          </div>
+          <span class="arrow-cta">${aIdx === DATA.articles.length - 1 ? 'Abrir Pase RSVP' : 'Ver Ficha'} <span class="arr">&#8599;</span></span>
+        </div>
+      `;
+      card.addEventListener('click', () => {
+        if (aIdx === DATA.articles.length - 1) {
+          openRsvp();
+        } else {
+          openArticleReader(art);
+        }
+      });
+      archGrid.appendChild(card);
+    });
+
+    // Chapter IV: Villa & Stay 50/50 Split with 4-Quadrant Bordered Dossiers + Interactive Swatches/Copy
+    const intPhotos = document.getElementById('interiorsPhotos');
+    const intDossiers = document.getElementById('interiorsDossiers');
+    DATA.interiors.forEach(proj => {
+      const pWrap = document.createElement('div');
+      pWrap.className = 'interiors-room-photo';
+      const pSafe = (proj.roomKey === 'prewed_walk') ? 'is-portrait-safe' : '';
+      pWrap.innerHTML = `<img class="${pSafe}" src="${DATA.imgs[proj.roomKey]}" alt="${proj.title}" />`;
+      pWrap.addEventListener('click', () => openLightbox(DATA.imgs[proj.roomKey], `${proj.title} — ${proj.roomCaption}`));
+      intPhotos.appendChild(pWrap);
+
+      let extraInteractive = `<span>${proj.obj1Label} &middot; ${proj.obj2Label}</span>`;
+      if (proj.kind === 'copycode') {
+        extraInteractive = `
+          <button type="button" class="code-copy-inline" id="blockCopyBtn">Copiar código: DIEGOCARLA27</button>
+          <span>${proj.obj1Label}</span>
+        `;
+      } else if (proj.kind === 'swatches') {
+        extraInteractive = `
+          <div class="earth-swatch-row" aria-label="Paleta de Vestimenta">
+            <button type="button" class="earth-swatch active" style="background:#D8CEBC" data-label="Arena Cálida — Lino beige, champán o tonos piedra" title="Arena Cálida"></button>
+            <button type="button" class="earth-swatch" style="background:#9A6345" data-label="Terracota — Teja, caldero o siena tostado" title="Terracota"></button>
+            <button type="button" class="earth-swatch" style="background:#666B54" data-label="Verde Olivo — Salvia, musgo u hoja de olivo" title="Verde Olivo"></button>
+            <button type="button" class="earth-swatch" style="background:#2F2A26" data-label="Grafito / Negro — Traje oscuro o vestido midi/largo clásico" title="Grafito"></button>
+          </div>
+          <span id="swatchNote">${proj.obj1Label}</span>
+        `;
+      }
+
+      const box = document.createElement('div');
+      box.className = 'dossier-box';
+      box.innerHTML = `
+        <div class="dossier-q dossier-q-tl">
+          <div>
+            <h3 class="dossier-title">${proj.title}</h3>
+            <p class="dossier-desc">${proj.desc}</p>
+          </div>
+          <div class="dossier-specs"><div class="dossier-specs-inner">${proj.notes}</div></div>
+        </div>
+        <div class="dossier-q dossier-q-tr">
+          <button class="plus-toggle" aria-expanded="false" aria-label="Ver más detalles">+</button>
+          <img class="cutout-img" src="${DATA.imgs[proj.obj2]}" alt="${proj.obj2Label}" />
+        </div>
+        <div class="dossier-q dossier-q-bl">
+          <button class="plus-toggle" aria-expanded="false" aria-label="Ver más detalles">+</button>
+          <img class="cutout-img" src="${DATA.imgs[proj.obj1]}" alt="${proj.obj1Label}" />
+        </div>
+        <div class="dossier-q dossier-q-br">
+          ${extraInteractive}
+        </div>
+      `;
+
+      box.querySelectorAll('.plus-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const open = box.classList.toggle('expanded');
+          btn.setAttribute('aria-expanded', String(open));
+        });
+      });
+      box.querySelectorAll('.cutout-img').forEach((im, idx) => {
+        const lbl = idx === 0 ? proj.obj2Label : proj.obj1Label;
+        im.addEventListener('click', () => openLightbox(im.src, `${proj.title} &middot; ${lbl}`));
+      });
+      const cpBtn = box.querySelector('#blockCopyBtn');
+      if (cpBtn) {
+        cpBtn.addEventListener('click', () => {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText('DIEGOCARLA27').catch(() => {});
+          }
+          cpBtn.textContent = 'Copiado: DIEGOCARLA27 ✓';
+          setTimeout(() => { cpBtn.textContent = 'Copiar código: DIEGOCARLA27'; }, 2000);
+        });
+      }
+      box.querySelectorAll('.earth-swatch').forEach(sw => {
+        sw.addEventListener('click', () => {
+          box.querySelectorAll('.earth-swatch').forEach(s => s.classList.toggle('active', s === sw));
+          const noteEl = box.querySelector('#swatchNote');
+          if (noteEl) noteEl.textContent = sw.dataset.label;
+        });
+      });
+
+      intDossiers.appendChild(box);
+    });
+
+    // =========================================================================
+    // 4. CONTINUOUS ANIMATION LOOP (CAROUSEL INERTIA + 8MM RAVELLO SUNLIGHT LOOP)
+    // =========================================================================
+    const filmCanvases = [];
+    let modalFilmEl = null;
+
+    function draw8mmFrame(ctx, w, h, t) {
+      const bg = ctx.createLinearGradient(0, 0, w, h);
+      bg.addColorStop(0, '#DFCEAE');
+      bg.addColorStop(0.55, '#AF8350');
+      bg.addColorStop(1, '#443222');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, w, h);
+
+      const sway = Math.sin(t * 0.7) * 14;
+      ctx.save();
+      ctx.fillStyle = 'rgba(255, 243, 212, 0.30)';
+      for (let i = 0; i < 4; i++) {
+        ctx.beginPath();
+        const x0 = 14 + i * 32 + sway;
+        ctx.moveTo(x0, 0);
+        ctx.lineTo(x0 + 18, 0);
+        ctx.lineTo(x0 - 26, h);
+        ctx.lineTo(x0 - 44, h);
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.restore();
+
+      const stemSway = Math.sin(t * 1.1) * 4;
+      ctx.fillStyle = '#33271D';
+      ctx.fillRect(w * 0.12, h * 0.72, w * 0.76, h * 0.28);
+
+      const glow = ctx.createRadialGradient(w * 0.52, h * 0.28, 2, w * 0.52, h * 0.28, w * 0.32);
+      glow.addColorStop(0, 'rgba(255, 216, 152, 0.92)');
+      glow.addColorStop(1, 'rgba(255, 185, 118, 0)');
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(w * 0.52, h * 0.28, w * 0.32, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.strokeStyle = 'rgba(42, 34, 24, 0.65)';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.moveTo(w * 0.74, h * 0.72);
+      ctx.quadraticCurveTo(w * 0.70 + stemSway, h * 0.50, w * 0.58 + stemSway * 1.4, h * 0.32);
+      ctx.stroke();
+
+      for (let m = 0; m < 8; m++) {
+        const mx = ((m * 37 + t * 9) % w);
+        const my = ((m * 53 - t * 6 + h * 10) % h);
+        ctx.fillStyle = `rgba(255, 246, 224, ${0.25 + 0.2 * Math.sin(t * 2 + m)})`;
+        ctx.beginPath();
+        ctx.arc(mx, my, 1.3, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      const flick = 0.04 * Math.sin(t * 18.0);
+      ctx.fillStyle = `rgba(24, 16, 10, ${0.20 + flick})`;
+      ctx.fillRect(0, 0, w, 10);
+      ctx.fillRect(0, h - 10, w, 10);
+    }
+
+    function tickLoop(nowMs) {
+      const t = nowMs * 0.001;
+      Object.values(carouselStates).forEach(st => {
+        const rect = st.wrap.getBoundingClientRect();
+        const scrollDrift = (rect.top - window.innerHeight * 0.5) * 0.06;
+        st.offset += (st.targetOffset - st.offset) * 0.12;
+        const maxSpan = st.track.scrollWidth / 2;
+        if (st.offset > 0) { st.offset -= maxSpan; st.targetOffset -= maxSpan; }
+        if (st.offset < -maxSpan) { st.offset += maxSpan; st.targetOffset += maxSpan; }
+        st.track.style.transform = `translate3d(${(st.offset + scrollDrift).toFixed(1)}px, 0, 0)`;
+      });
+
+      filmCanvases.forEach(fc => draw8mmFrame(fc.ctx, fc.el.width, fc.el.height, t));
+      if (modalFilmEl && modalFilmEl.isConnected) {
+        draw8mmFrame(modalFilmEl.getContext('2d'), modalFilmEl.width, modalFilmEl.height, t);
+      }
+      rafId = requestAnimationFrame(tickLoop);
+    }
+    rafId = requestAnimationFrame(tickLoop);
+
+    // =========================================================================
+    // 5. SCROLL REVEALS & HANDWRITTEN QUOTE SVG DRAW-IN
+    // =========================================================================
+    let quoteDrawn = isThumb;
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        if (entry.target.id === 'quoteSvgBox' && !quoteDrawn) {
+          quoteDrawn = true;
+          animateSignature(entry.target, 60, 11, 0.44);
+        } else {
+          entry.target.classList.add('in-view');
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.reveal-on-scroll').forEach(el => io.observe(el));
+    const qBox = document.getElementById('quoteSvgBox');
+    if (qBox) {
+      if (!isThumb) {
+        qBox.querySelectorAll('path').forEach(p => {
+          const l = p.getTotalLength ? p.getTotalLength() : 90;
+          p.style.strokeDasharray = l;
+          p.style.strokeDashoffset = l;
+        });
+      }
+      io.observe(qBox);
+    }
+
+    window.addEventListener('scroll', updateScrollChrome, { passive: true });
+    updateScrollChrome();
+
+    // =========================================================================
+    // 6. STATEFUL CHAPTER NAVIGATION, STORY DRAWER, MODALS & RSVP ENGINE
+    // =========================================================================
+    function switchChapter(id) {
+      if (id === currentChapter) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      closeModals();
+      if (aboutOpen) toggleAbout(false);
+
+      chapterStage.classList.add('switching');
+      setTimeout(() => {
+        currentChapter = id;
+        document.querySelectorAll('.chapter-view').forEach(v => v.classList.remove('active'));
+        document.getElementById('view-' + id).classList.add('active');
+
+        if (navMatrix) {
+          navMatrix.dataset.active = id;
+          navMatrix.classList.remove('open');
+          navMatrix.querySelectorAll('.nav-cell').forEach(c => {
+            c.classList.toggle('active', c.dataset.chapter === id);
+          });
+        }
+        document.querySelectorAll('.footer-ch-link').forEach(l => {
+          l.classList.toggle('active', l.dataset.chapter === id);
+        });
+
+        if (id === 'studio') {
+          document.body.classList.remove('chapter-alt');
+        } else {
+          document.body.classList.add('chapter-alt');
+        }
+
+        window.scrollTo(0, 0);
+        updateScrollChrome();
+        requestAnimationFrame(() => chapterStage.classList.remove('switching'));
+      }, 260);
+    }
+
+    document.querySelectorAll('[data-chapter]').forEach(btn => {
+      btn.addEventListener('click', () => switchChapter(btn.dataset.chapter));
+    });
+
+    function toggleAbout(forceState) {
+      aboutOpen = typeof forceState === 'boolean' ? forceState : !aboutOpen;
+      aboutOverlay.classList.toggle('open', aboutOpen);
+      if (!aboutOpen) {
+        updateScrollChrome();
+      }
+    }
+
+    const aboutToggleBtn = document.getElementById('aboutToggleBtn');
+    if (aboutToggleBtn) aboutToggleBtn.addEventListener('click', () => toggleAbout());
+    const contactOpenBtn = document.getElementById('contactOpenBtn');
+    if (contactOpenBtn) contactOpenBtn.addEventListener('click', () => openRsvp());
+
+    document.getElementById('aboutCloseBtn').addEventListener('click', () => toggleAbout(false));
+    aboutOverlay.addEventListener('click', e => {
+      if (e.target === aboutOverlay) toggleAbout(false);
+    });
+
+    const lightboxModal = document.getElementById('lightboxModal');
+    const articleModal = document.getElementById('articleModal');
+    const articleSheetBody = document.getElementById('articleSheetBody');
+
+    function openLightbox(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCap').textContent = caption || '';
+      lightboxModal.classList.add('open');
+    }
+
+    function openArticleReader(art) {
+      articleSheetBody.innerHTML = `
+        <div style="font-size:12px;color:var(--ink-muted);">${art.cat} &middot; ${art.year}</div>
+        <h2 style="font-size:26px;line-height:30px;">${art.pub} ${art.title}</h2>
+        <img src="${DATA.imgs[art.key]}" alt="${art.title}" />
+        <p style="font-size:18px;line-height:24px;">${art.excerpt}</p>
+        <div style="display:flex;gap:14px;padding-top:8px;">
+          <button type="button" class="contact-submit" onclick="window.WeddingSite.openRsvp()">Responder RSVP</button>
+          <button type="button" class="contact-submit" onclick="window.WeddingSite.downloadIcs()">Añadir al Calendario (.ICS)</button>
+        </div>
+      `;
+      articleModal.classList.add('open');
+    }
+
+    function openEditionReader(ed) {
+      articleSheetBody.innerHTML = `
+        <div style="font-size:12px;color:var(--ink-muted);">${ed.roman}</div>
+        <h2 style="font-size:26px;line-height:30px;">${ed.title}</h2>
+        <img src="${DATA.imgs[ed.key]}" alt="${ed.title}" />
+        <p style="font-size:18px;line-height:24px;">${ed.summary}</p>
+        <p style="font-size:15px;line-height:21px;color:var(--ink);">${ed.detail}</p>
+        <div style="display:flex;gap:12px;padding-top:6px;">
+          <button type="button" class="contact-submit" onclick="window.WeddingSite.downloadIcs()">Exportar .ICS</button>
+          <button type="button" class="contact-submit" onclick="window.WeddingSite.openRsvp()">Confirmar asistencia</button>
+        </div>
+      `;
+      articleModal.classList.add('open');
+    }
+
+    function openCinemaModal() {
+      articleSheetBody.innerHTML = `
+        <div style="font-size:12px;color:var(--ink-muted);">Estudio en 8mm &middot; Masía del Túria</div>
+        <h2 style="font-size:24px;line-height:28px;">Luz de tarde sobre piedra caliza y naranjos</h2>
+        <div style="background:#1C1611;display:flex;justify-content:center;padding:12px 0;">
+          <canvas id="modalFilmCanvas" width="240" height="320" style="height:300px;width:auto;"></canvas>
+        </div>
+        <p style="font-size:14px;line-height:20px;color:var(--ink-muted);">Estudio continuo en Super 8mm rodado en el naranjal y la pérgola de Riba-roja de Túria preparando nuestro fin de semana de octubre de 2027.</p>
+      `;
+      modalFilmEl = document.getElementById('modalFilmCanvas');
+      articleModal.classList.add('open');
+    }
+
+    function downloadIcs() {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//DiegoYCarla//RibaRoja2027//ES',
+        'BEGIN:VEVENT',
+        'UID:diego-carla-ceremonia-2027@diegoycarla.es',
+        'DTSTAMP:20261117T000000Z',
+        'DTSTART:20271016T153000Z',
+        'DTEND:20271017T023000Z',
+        'SUMMARY:Boda de Diego y Carla',
+        'LOCATION:Masía del Túria, Camí de la Vallesa, Riba-roja de Túria, València',
+        'DESCRIPTION:Preboda Vie 15 Oct (19:30), Ceremonia Sáb 16 Oct (17:30 CEST, buses 16:30), Esmorzaret Dom 17 Oct (11:30). Código hoteles: DIEGOCARLA27.',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Diego-Carla-Riba-roja-2027.ics';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    const RSVP_STORAGE_KEY = 'diego_carla_pass_2027';
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, ch => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[ch]));
+    }
+
+    function readSavedRsvp() {
+      try {
+        return JSON.parse(localStorage.getItem(RSVP_STORAGE_KEY) || 'null');
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function initInlineRsvp() {
+      const mount = document.getElementById('inlineRsvpMount');
+      if (!mount) return;
+
+      function renderInlineForm(prefill) {
+        let choice = (prefill && prefill.choice) || null;
+        const guestCount = (prefill && prefill.guests) || '1';
+        const menuChoice = (prefill && prefill.menu) || 'Menú Tradicional Valenciano';
+        const savedEvents = (prefill && Array.isArray(prefill.events)) ? prefill.events : [];
+
+        mount.innerHTML = `
+          <div class="rsvp-folio-header">
+            <h2 class="rsvp-folio-title">Por favor, confirmad antes del 31 de agosto</h2>
+          </div>
+          <form class="rsvp-inline-form" id="inlineRsvpForm" novalidate>
+            <div class="rsvp-field-row">
+              <div>
+                <label class="rsvp-field-label" for="inlineRsvpName">Nombre y Apellidos</label>
+                <input class="contact-input" id="inlineRsvpName" type="text" required placeholder="Nombre(s) completo(s) *" value="${escapeHtml(prefill ? prefill.name : '')}" />
+              </div>
+              <div>
+                <label class="rsvp-field-label" for="inlineRsvpEmail">Correo Electrónico</label>
+                <input class="contact-input" id="inlineRsvpEmail" type="email" required placeholder="tu@correo.es *" value="${escapeHtml(prefill ? prefill.email : '')}" />
+              </div>
+            </div>
+
+            <div>
+              <span class="rsvp-field-label">Asistencia</span>
+              <div class="rsvp-toggle-group">
+                <button type="button" class="rsvp-toggle-btn ${choice === 'accept' ? 'selected' : ''}" data-inline-choice="accept">¡Allí estaremos!</button>
+                <button type="button" class="rsvp-toggle-btn ${choice === 'decline' ? 'selected' : ''}" data-inline-choice="decline">No podremos asistir</button>
+              </div>
+            </div>
+
+            <div class="rsvp-inline-events" id="inlineRsvpEvents" style="${choice === 'decline' ? 'opacity:0.35;pointer-events:none;' : ''}">
+              <div>
+                <span class="rsvp-field-label">Citas del Fin de Semana</span>
+                <div class="rsvp-checks">
+                  <label><input type="checkbox" name="iwev" value="Vie · Preboda" ${savedEvents.includes('Vie · Preboda') ? 'checked' : ''} /> Vie · Preboda (19:30)</label>
+                  <label><input type="checkbox" name="iwev" value="Sáb · Ceremonia y Fiesta" ${savedEvents.includes('Sáb · Ceremonia y Fiesta') ? 'checked' : ''} /> Sáb · Ceremonia y Fiesta (17:30)</label>
+                  <label><input type="checkbox" name="iwev" value="Dom · Esmorzaret" ${savedEvents.includes('Dom · Esmorzaret') ? 'checked' : ''} /> Dom · Esmorzaret (11:30)</label>
+                </div>
+              </div>
+
+              <div class="rsvp-field-row">
+                <div>
+                  <label class="rsvp-field-label" for="inlineRsvpGuests">Número de Invitados</label>
+                  <select class="contact-select" id="inlineRsvpGuests">
+                    <option value="1" ${guestCount === '1' ? 'selected' : ''}>1 persona</option>
+                    <option value="2" ${guestCount === '2' ? 'selected' : ''}>2 personas</option>
+                    <option value="3+" ${guestCount === '3+' ? 'selected' : ''}>3+ familia</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="rsvp-field-label" for="inlineRsvpMenu">Elección de Menú</label>
+                  <select class="contact-select" id="inlineRsvpMenu">
+                    <option value="Menú Tradicional Valenciano" ${menuChoice === 'Menú Tradicional Valenciano' ? 'selected' : ''}>Menú Tradicional Valenciano (Lonja y Huerta)</option>
+                    <option value="Menú Vegetariano / Vegano" ${menuChoice === 'Menú Vegetariano / Vegano' ? 'selected' : ''}>Menú Vegetariano / Vegano de Temporada</option>
+                    <option value="Sin gluten / Alergia específica" ${menuChoice === 'Sin gluten / Alergia específica' ? 'selected' : ''}>Sin gluten / Alergia específica</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="rsvp-field-label" for="inlineRsvpNote">Autobús, Alergias y Canción</label>
+                <input class="contact-input" id="inlineRsvpNote" type="text" placeholder="Bus desde València, alergias o canción para el DJ" value="${escapeHtml(prefill ? (prefill.note || '') : '')}" />
+              </div>
+            </div>
+
+            <p id="inlineRsvpErr" style="font-size:13px;color:#8B3A2B;min-height:16px;"></p>
+
+            <div class="rsvp-inline-footer">
+              <button class="contact-submit" type="submit">Confirmar y Generar Pase</button>
+              <button type="button" class="inline-editorial-btn" style="font-size:13px;" onclick="window.WeddingSite.downloadIcs()">Añadir fin de semana al calendario (.ics)</button>
+            </div>
+          </form>
+        `;
+
+        mount.querySelectorAll('[data-inline-choice]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            choice = btn.dataset.inlineChoice;
+            mount.querySelectorAll('[data-inline-choice]').forEach(x => x.classList.toggle('selected', x === btn));
+            const evBox = document.getElementById('inlineRsvpEvents');
+            evBox.style.opacity = choice === 'decline' ? '0.35' : '1';
+            evBox.style.pointerEvents = choice === 'decline' ? 'none' : 'auto';
+          });
+        });
+
+        document.getElementById('inlineRsvpForm').addEventListener('submit', e => {
+          e.preventDefault();
+          const name = document.getElementById('inlineRsvpName').value.trim();
+          const email = document.getElementById('inlineRsvpEmail').value.trim();
+          if (!name || !email || email.indexOf('@') < 1) {
+            document.getElementById('inlineRsvpErr').textContent = 'Por favor, introduce tu(s) nombre(s) y un correo válido.';
+            return;
+          }
+          if (!choice) {
+            document.getElementById('inlineRsvpErr').textContent = 'Por favor, indícanos si podréis acompañarnos o no.';
+            return;
+          }
+          const evs = Array.from(mount.querySelectorAll('input[name="iwev"]:checked')).map(c => c.value);
+          const rec = {
+            name,
+            email,
+            choice,
+            guests: document.getElementById('inlineRsvpGuests').value,
+            events: evs,
+            menu: document.getElementById('inlineRsvpMenu').value,
+            note: document.getElementById('inlineRsvpNote').value.trim()
+          };
+          try { localStorage.setItem(RSVP_STORAGE_KEY, JSON.stringify(rec)); } catch (err) {}
+          renderInlinePass(rec);
+        });
+      }
+
+      function renderInlinePass(rec) {
+        const partyLabel = rec.guests ? ` (${escapeHtml(rec.guests)})` : '';
+        mount.innerHTML = `
+          <div class="rsvp-folio-header">
+            <span class="rsvp-folio-eyebrow">Masía del Túria &middot; Pase de Invitado Confirmado</span>
+            <h2 class="rsvp-folio-title">${rec.choice === 'accept' ? '¡Qué alegría celebrarlo juntos!' : 'Os tendremos muy presentes'}</h2>
+            <p class="rsvp-folio-sub">${rec.choice === 'accept' ? 'Vuestro sitio bajo los naranjos y en el invernadero queda reservado.' : 'Brindaremos por vosotros desde Riba-roja.'}</p>
+          </div>
+          <div class="rsvp-inline-pass">
+            <div class="rsvp-inline-pass-head">
+              <span>Pase #DC-2027</span>
+              <span>16 &middot; X &middot; 2027</span>
+            </div>
+            <div><strong>Invitado(s):</strong> ${escapeHtml(rec.name)}${rec.choice === 'accept' ? partyLabel : ''}</div>
+            <div><strong>Asistencia:</strong> ${rec.choice === 'accept' ? '¡Allí estaremos!' : 'Con mucha pena, no podemos asistir'}</div>
+            <div><strong>Programa:</strong> ${rec.choice === 'accept' && rec.events && rec.events.length ? escapeHtml(rec.events.join(' · ')) : 'Anotado con cariño'}</div>
+            <div><strong>Menú y Notas:</strong> ${rec.choice === 'accept' ? (escapeHtml(rec.menu) + (rec.note ? ' — ' + escapeHtml(rec.note) : '')) : 'Nos faltará vuestro abrazo en Riba-roja.'}</div>
+          </div>
+          <div class="rsvp-pass-actions">
+            <button type="button" class="contact-submit" onclick="window.WeddingSite.downloadIcs()">Descargar Calendario .ICS</button>
+            <button type="button" class="contact-submit" onclick="window.print()">Imprimir Pase</button>
+            <button type="button" class="contact-submit" id="inlineEditRsvpBtn">Editar Respuesta</button>
+          </div>
+        `;
+        document.getElementById('inlineEditRsvpBtn').addEventListener('click', () => renderInlineForm(rec));
+      }
+
+      const saved = readSavedRsvp();
+      if (saved && saved.name && !isThumb) {
+        renderInlinePass(saved);
+      } else {
+        renderInlineForm(saved);
+      }
+    }
+
+    initInlineRsvp();
+
+    function openRsvp() {
+      if (aboutOpen) toggleAbout(false);
+      let saved = readSavedRsvp();
+
+      function renderRsvpForm(prefill) {
+        let choice = (prefill && prefill.choice) || null;
+        const guestCount = (prefill && prefill.guests) || '1';
+        const menuChoice = (prefill && prefill.menu) || 'Menú Tradicional Valenciano';
+        const savedEvents = (prefill && Array.isArray(prefill.events)) ? prefill.events : [];
+
+        articleSheetBody.innerHTML = `
+          <div style="font-size:12px;color:var(--ink-muted);">Riba-roja de Túria &middot; Confirmar antes del 31 de agosto de 2027</div>
+          <h2 style="font-size:26px;line-height:30px;">Confirmación de Asistencia &mdash; Diego y Carla</h2>
+          <p style="font-size:15px;line-height:21px;">Indicarnos a qué citas os apuntáis del 15 al 17 de octubre de 2027, si necesitáis autobús o tenéis alergias. Dudas en <strong>boda@diegoycarla.es</strong>.</p>
+          <form class="contact-form" id="weddingRsvpForm" novalidate>
+            <input class="contact-input" id="rsvpName" type="text" required placeholder="Nombre(s) y Apellidos *" value="${escapeHtml(prefill ? prefill.name : '')}" />
+            <input class="contact-input" id="rsvpEmail" type="email" required placeholder="Correo electrónico *" value="${escapeHtml(prefill ? prefill.email : '')}" />
+            <div class="rsvp-toggle-group">
+              <button type="button" class="rsvp-toggle-btn ${choice === 'accept' ? 'selected' : ''}" data-choice="accept">¡Allí estaremos!</button>
+              <button type="button" class="rsvp-toggle-btn ${choice === 'decline' ? 'selected' : ''}" data-choice="decline">No podremos asistir</button>
+            </div>
+            <div id="rsvpEventFields" style="${choice === 'decline' ? 'opacity:0.35;pointer-events:none;' : ''} display:flex; flex-direction:column; gap:12px;">
+              <div class="rsvp-checks">
+                <label><input type="checkbox" name="wev" value="Vie · Preboda" ${savedEvents.includes('Vie · Preboda') ? 'checked' : ''} /> Vie · Preboda</label>
+                <label><input type="checkbox" name="wev" value="Sáb · Ceremonia y Fiesta" ${savedEvents.includes('Sáb · Ceremonia y Fiesta') ? 'checked' : ''} /> Sáb · Ceremonia</label>
+                <label><input type="checkbox" name="wev" value="Dom · Esmorzaret" ${savedEvents.includes('Dom · Esmorzaret') ? 'checked' : ''} /> Dom · Esmorzaret</label>
+              </div>
+              <select class="contact-select" id="rsvpGuests" aria-label="Número de Invitados">
+                <option value="1" ${guestCount === '1' ? 'selected' : ''}>1 persona</option>
+                <option value="2" ${guestCount === '2' ? 'selected' : ''}>2 personas</option>
+                <option value="3+" ${guestCount === '3+' ? 'selected' : ''}>3+ familia</option>
+              </select>
+              <select class="contact-select" id="rsvpMenu">
+                <option value="Menú Tradicional Valenciano" ${menuChoice === 'Menú Tradicional Valenciano' ? 'selected' : ''}>Menú Tradicional Valenciano (Lonja y Huerta)</option>
+                <option value="Menú Vegetariano / Vegano" ${menuChoice === 'Menú Vegetariano / Vegano' ? 'selected' : ''}>Menú Vegetariano / Vegano de Temporada</option>
+                <option value="Sin gluten / Alergia específica" ${menuChoice === 'Sin gluten / Alergia específica' ? 'selected' : ''}>Sin gluten / Alergia específica</option>
+              </select>
+              <input class="contact-input" id="rsvpNote" type="text" placeholder="Bus desde València, alergias o canción para el DJ" value="${escapeHtml(prefill ? (prefill.note || '') : '')}" />
+            </div>
+            <p id="rsvpErr" style="font-size:12px;color:#8B3A2B;min-height:14px;"></p>
+            <button class="contact-submit" type="submit">Confirmar y Generar Pase</button>
+          </form>
+        `;
+
+        articleSheetBody.querySelectorAll('.rsvp-toggle-btn').forEach(b => {
+          b.addEventListener('click', () => {
+            choice = b.dataset.choice;
+            articleSheetBody.querySelectorAll('.rsvp-toggle-btn').forEach(x => x.classList.toggle('selected', x === b));
+            const ef = document.getElementById('rsvpEventFields');
+            ef.style.opacity = choice === 'decline' ? '0.35' : '1';
+            ef.style.pointerEvents = choice === 'decline' ? 'none' : 'auto';
+          });
+        });
+
+        document.getElementById('weddingRsvpForm').addEventListener('submit', e => {
+          e.preventDefault();
+          const name = document.getElementById('rsvpName').value.trim();
+          const email = document.getElementById('rsvpEmail').value.trim();
+          if (!name || !email || email.indexOf('@') < 1) {
+            document.getElementById('rsvpErr').textContent = 'Por favor, introduce tu(s) nombre(s) y un correo válido.';
+            return;
+          }
+          if (!choice) {
+            document.getElementById('rsvpErr').textContent = 'Por favor, indícanos si podréis acompañarnos o no.';
+            return;
+          }
+          const evs = Array.from(articleSheetBody.querySelectorAll('input[name="wev"]:checked')).map(c => c.value);
+          const rec = {
+            name,
+            email,
+            choice,
+            guests: document.getElementById('rsvpGuests').value,
+            events: evs,
+            menu: document.getElementById('rsvpMenu').value,
+            note: document.getElementById('rsvpNote').value.trim()
+          };
+          try { localStorage.setItem(RSVP_STORAGE_KEY, JSON.stringify(rec)); } catch (err) {}
+          initInlineRsvp();
+          renderConfirmedPass(rec);
+        });
+      }
+
+      function renderConfirmedPass(rec) {
+        const partyLabel = rec.guests ? ` (${escapeHtml(rec.guests)})` : '';
+        articleSheetBody.innerHTML = `
+          <div style="font-size:12px;color:var(--ink-muted);">Masía del Túria &middot; Pase de Invitado Confirmado</div>
+          <h2 style="font-size:26px;line-height:30px;">${rec.choice === 'accept' ? '¡Qué alegría celebrarlo juntos!' : 'Os tendremos muy presentes'}</h2>
+          <div class="passes-card" id="sealedPassCard">
+            <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--ink-muted);border-bottom:1px solid var(--line);padding-bottom:8px;">
+              <span>PASE #DC-2027</span>
+              <span>16 &middot; X &middot; 2027</span>
+            </div>
+            <div><strong>Invitado(s):</strong> ${escapeHtml(rec.name)}${rec.choice === 'accept' ? partyLabel : ''}</div>
+            <div><strong>Asistencia:</strong> ${rec.choice === 'accept' ? '¡Allí estaremos!' : 'Con mucha pena, no podemos asistir'}</div>
+            <div><strong>Programa:</strong> ${rec.choice === 'accept' && rec.events && rec.events.length ? escapeHtml(rec.events.join(' · ')) : 'Anotado con cariño'}</div>
+            <div><strong>Menú / Notas:</strong> ${rec.choice === 'accept' ? (escapeHtml(rec.menu) + (rec.note ? ' — ' + escapeHtml(rec.note) : '')) : 'Brindaremos por vosotros en Riba-roja.'}</div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" class="contact-submit" onclick="window.WeddingSite.downloadIcs()">Descargar Calendario .ICS</button>
+            <button type="button" class="contact-submit" onclick="window.print()">Imprimir Pase</button>
+            <button type="button" class="contact-submit" id="editRsvpBtn">Editar Respuesta</button>
+          </div>
+        `;
+        document.getElementById('editRsvpBtn').addEventListener('click', () => renderRsvpForm(rec));
+      }
+
+      if (saved && saved.name && !isThumb) {
+        renderConfirmedPass(saved);
+      } else {
+        renderRsvpForm(saved);
+      }
+      articleModal.classList.add('open');
+    }
+
+    function closeModals() {
+      lightboxModal.classList.remove('open');
+      articleModal.classList.remove('open');
+      modalFilmEl = null;
+    }
+
+    lightboxModal.addEventListener('click', e => { if (e.target === lightboxModal) closeModals(); });
+    articleModal.addEventListener('click', e => { if (e.target === articleModal) closeModals(); });
+
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeModals();
+        if (aboutOpen) toggleAbout(false);
+      }
+    });
+
+    window.WeddingSite = {
+      switchChapter,
+      toggleAbout,
+      openLightbox,
+      openRsvp,
+      openCinemaModal,
+      downloadIcs,
+      closeModals,
+      nudgeCarousel: (id, delta) => {
+        if (carouselStates[id]) carouselStates[id].targetOffset += delta;
+      }
+    };
+  })();
+  </script>
+</body>
+</html>
