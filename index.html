@@ -35,8 +35,8 @@
       color: var(--ink);
       font-family: var(--font-serif);
       font-size: 20px;
-      line-height: 24px;
-      letter-spacing: -0.01em;
+      line-height: 28px;
+      letter-spacing: -0.005em;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
@@ -178,8 +178,8 @@
 
     #introBioBox {
       margin-top: clamp(16px, 2.8vh, 28px);
-      width: 420px;
-      max-width: calc(100vw - 44px);
+      width: 480px;
+      max-width: calc(100vw - 40px);
       text-align: center;
       display: flex;
       flex-direction: column;
@@ -192,11 +192,11 @@
     #introBioText {
       font-family: var(--font-serif);
       font-style: italic;
-      font-size: clamp(15px, 2.1vh, 18px);
-      line-height: 1.38;
+      font-size: clamp(18px, 2.35vh, 21px);
+      line-height: 1.44;
       letter-spacing: 0.01em;
       font-weight: 400;
-      color: rgba(239, 230, 213, 0.92);
+      color: rgba(239, 230, 213, 0.94);
     }
 
     #introBioText .char-reveal {
@@ -228,33 +228,33 @@
 
     .welcome-date-block,
     .welcome-venue-block {
-      font-size: clamp(14px, 1.95vh, 17px);
-      line-height: 1.35;
-      letter-spacing: 0.02em;
+      font-size: clamp(16px, 2.1vh, 19px);
+      line-height: 1.4;
+      letter-spacing: 0.015em;
       color: #EFE6D5;
     }
 
     .welcome-date-block em,
     .welcome-venue-block em {
       font-style: italic;
-      color: rgba(239, 230, 213, 0.86);
+      color: rgba(239, 230, 213, 0.9);
     }
 
     .welcome-venue-sub {
       display: block;
-      font-size: clamp(12px, 1.55vh, 14px);
+      font-size: clamp(13px, 1.7vh, 15px);
       letter-spacing: 0.05em;
       text-transform: uppercase;
-      color: rgba(239, 230, 213, 0.68);
-      margin-top: 2px;
+      color: rgba(239, 230, 213, 0.78);
+      margin-top: 3px;
     }
 
     .welcome-reception {
       font-family: 'Cormorant Garamond', var(--font-serif);
       font-style: italic;
-      font-size: clamp(17px, 2.2vh, 21px);
-      line-height: 1.2;
-      color: rgba(239, 230, 213, 0.88);
+      font-size: clamp(19px, 2.4vh, 23px);
+      line-height: 1.28;
+      color: rgba(239, 230, 213, 0.92);
       margin-top: 2px;
     }
 
@@ -300,10 +300,10 @@
       bottom: 18px;
       left: 50%;
       transform: translateX(-50%);
-      font-size: 11px;
-      letter-spacing: 0.11em;
+      font-size: 13px;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
-      color: rgba(239, 230, 213, 0.62);
+      color: rgba(239, 230, 213, 0.78);
       opacity: 0;
       transition: opacity 0.8s ease 1.8s;
       pointer-events: none;
@@ -366,7 +366,7 @@
     .header-actions {
       grid-column: 9 / span 2;
       justify-self: end;
-      padding-top: 22px;
+      padding-top: 18px;
       display: flex;
       flex-direction: column;
       gap: 6px;
@@ -375,9 +375,9 @@
     }
 
     .header-link {
-      font-size: 12px;
-      line-height: 10px;
-      letter-spacing: -0.2px;
+      font-size: 15px;
+      line-height: 18px;
+      letter-spacing: 0;
       padding: 2px 0;
       white-space: nowrap;
       transition: opacity 0.25s ease;
@@ -411,8 +411,8 @@
       top: 20px;
       left: 20px;
       z-index: 9000;
-      width: 148px;
-      height: 44px;
+      width: 174px;
+      height: 50px;
       display: flex;
       flex-direction: column;
       border: 1px solid var(--line);
@@ -442,8 +442,8 @@
 
     #navMatrix:hover,
     #navMatrix.open {
-      width: 268px;
-      height: 248px;
+      width: 318px;
+      height: 262px;
       background: rgba(255, 255, 255, 0.96);
     }
 
@@ -464,7 +464,7 @@
       display: flex;
       align-items: flex-start;
       justify-content: flex-start;
-      padding: 6px 10px;
+      padding: 7px 11px;
       min-width: 0;
       overflow: hidden;
       transition: flex 0.42s var(--ease-out-expo) 0.04s, background-color 0.25s ease;
@@ -475,9 +475,9 @@
     }
 
     .nav-cell span {
-      font-size: 12px;
-      line-height: 14px;
-      letter-spacing: -0.2px;
+      font-size: 15px;
+      line-height: 18px;
+      letter-spacing: 0;
       white-space: nowrap;
       color: var(--ink);
       opacity: 0;
@@ -571,9 +571,9 @@
       align-self: center;
       display: flex;
       flex-direction: column;
-      gap: 16px;
-      font-size: 20px;
-      line-height: 26px;
+      gap: 18px;
+      font-size: 21px;
+      line-height: 30px;
     }
 
     .about-right-col {
@@ -582,17 +582,17 @@
       display: flex;
       flex-direction: column;
       gap: 20px;
-      font-size: 13px;
-      line-height: 17px;
-      letter-spacing: -0.15px;
+      font-size: 16px;
+      line-height: 23px;
+      letter-spacing: 0;
     }
 
     .about-right-col a {
       display: block;
-      line-height: 17px;
+      line-height: 23px;
       text-decoration: underline;
       text-decoration-thickness: 0.5px;
-      text-underline-offset: 2px;
+      text-underline-offset: 3px;
       transition: opacity 0.25s ease;
     }
 
@@ -602,7 +602,7 @@
 
     .about-close-btn {
       margin-top: 8px;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       color: var(--ink-muted);
@@ -684,9 +684,9 @@
     }
 
     .spotlight-eyebrow {
-      font-size: 10px;
-      line-height: 13px;
-      letter-spacing: 0.11em;
+      font-size: 13px;
+      line-height: 18px;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: var(--ink-muted);
     }
@@ -695,11 +695,11 @@
       font-family: 'Cormorant Garamond', var(--font-serif);
       font-style: italic;
       font-weight: 400;
-      font-size: 25px;
-      line-height: 1.24;
-      letter-spacing: -0.005em;
+      font-size: 26px;
+      line-height: 1.3;
+      letter-spacing: 0;
       color: var(--ink-strong);
-      padding: 16px 0 18px;
+      padding: 18px 0 20px;
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
     }
@@ -711,12 +711,12 @@
 
     .spotlight-ledger-row {
       display: grid;
-      grid-template-columns: 48px 1fr;
-      gap: 10px;
-      padding: 7px 0;
+      grid-template-columns: 58px 1fr;
+      gap: 12px;
+      padding: 10px 0;
       border-bottom: 1px solid var(--line);
-      font-size: 12px;
-      line-height: 16px;
+      font-size: 15.5px;
+      line-height: 22px;
       color: var(--ink);
     }
 
@@ -728,40 +728,40 @@
 
     .spotlight-two-col-copy {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       gap: 18px;
-      margin-top: 22px;
-      padding-top: 16px;
+      margin-top: 24px;
+      padding-top: 20px;
       border-top: 1px solid var(--line);
-      font-size: 15px;
-      line-height: 21px;
-      letter-spacing: -0.01em;
+      font-size: 19px;
+      line-height: 28px;
+      letter-spacing: 0;
       color: var(--ink);
     }
 
     .spotlight-dropcap::first-letter {
       font-family: 'Cormorant Garamond', var(--font-serif);
       float: left;
-      font-size: 40px;
-      line-height: 0.82;
-      padding-right: 7px;
-      padding-top: 3px;
+      font-size: 48px;
+      line-height: 0.84;
+      padding-right: 8px;
+      padding-top: 4px;
       color: var(--ink-strong);
     }
 
     .spotlight-subnote {
-      padding-top: 14px;
+      padding-top: 16px;
       border-top: 1px solid var(--line);
     }
 
     .spotlight-photo-offset {
-      margin-top: 14px;
+      margin-top: 16px;
     }
 
     .figure-frame {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 8px;
     }
 
     .figure-frame img {
@@ -780,11 +780,11 @@
     .ratio-2-3 { aspect-ratio: 2 / 3; }
 
     .caption-micro {
-      font-size: 10px;
-      line-height: 12px;
-      letter-spacing: -0.1px;
+      font-size: 15px;
+      line-height: 21px;
+      letter-spacing: 0;
       color: var(--ink);
-      opacity: 0.86;
+      opacity: 0.92;
     }
 
     /* Asymmetric Pre-Wedding Editorial Collage Grid (Block 4) */
@@ -876,9 +876,9 @@
     .collage-ratio-4-5 { aspect-ratio: 4 / 5; }
 
     .collage-note {
-      font-size: 12px;
-      line-height: 15px;
-      letter-spacing: 0.02em;
+      font-size: 15px;
+      line-height: 21px;
+      letter-spacing: 0.01em;
       color: var(--ink-strong);
       font-weight: 400;
     }
@@ -923,28 +923,28 @@
     }
 
     .lead-para {
-      font-size: 20px;
-      line-height: 24px;
-      letter-spacing: -0.2px;
-      text-indent: 118px;
+      font-size: 21px;
+      line-height: 30px;
+      letter-spacing: -0.005em;
+      text-indent: 96px;
     }
 
     .body-para {
       font-size: 20px;
-      line-height: 24px;
-      letter-spacing: -0.2px;
+      line-height: 29px;
+      letter-spacing: -0.005em;
     }
 
     .body-stack {
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 24px;
     }
 
     .margin-note {
-      font-size: 12px;
-      line-height: 14.4px;
-      letter-spacing: -0.2px;
+      font-size: 15.5px;
+      line-height: 22px;
+      letter-spacing: 0;
       color: var(--ink);
     }
 
@@ -956,7 +956,7 @@
     .inline-editorial-btn {
       text-decoration: underline;
       text-decoration-thickness: 0.5px;
-      text-underline-offset: 2px;
+      text-underline-offset: 3px;
       transition: opacity 0.25s ease;
     }
 
@@ -965,43 +965,47 @@
       opacity: 0.55;
     }
 
+    .col-margin-right-offset {
+      margin-top: -120px;
+    }
+
     /* Quiet Architectural Countdown & Chapter Index */
     .countdown-margin {
-      margin-bottom: 16px;
-      padding: 10px 0;
+      margin-bottom: 18px;
+      padding: 12px 0;
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 6px;
+      gap: 8px;
       text-align: left;
     }
 
     .cd-cell-val {
       display: block;
-      font-size: 18px;
-      line-height: 20px;
+      font-size: 22px;
+      line-height: 26px;
       font-variant-numeric: tabular-nums;
       color: var(--ink-strong);
     }
 
     .cd-cell-lbl {
       display: block;
-      font-size: 9px;
-      line-height: 12px;
-      letter-spacing: 0.03em;
+      font-size: 11px;
+      line-height: 15px;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       color: var(--ink-muted);
     }
 
     .story-chronology {
-      margin-top: 18px;
+      margin-top: 22px;
       border-top: 1px solid var(--line);
     }
 
     .chron-row {
       border-bottom: 1px solid var(--line);
-      padding: 10px 0;
+      padding: 12px 0;
     }
 
     .chron-btn {
@@ -1009,17 +1013,18 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      font-size: 14px;
-      line-height: 18px;
+      gap: 12px;
+      font-size: 17px;
+      line-height: 23px;
       text-align: left;
       color: var(--ink-strong);
     }
 
     .chron-detail {
       display: none;
-      padding-top: 6px;
-      font-size: 13px;
-      line-height: 17px;
+      padding-top: 8px;
+      font-size: 16px;
+      line-height: 24px;
       color: var(--ink);
     }
 
@@ -1028,11 +1033,12 @@
     }
 
     .fig-tag {
-      font-size: 8px;
+      font-size: 11px;
       font-weight: 600;
-      letter-spacing: 0.02em;
-      padding-right: 14px;
+      letter-spacing: 0.05em;
+      padding-right: 10px;
       vertical-align: baseline;
+      color: var(--ink-strong);
     }
 
     .sticky-box {
@@ -1271,9 +1277,9 @@
 
     .mosaic-filter-pill {
       pointer-events: auto;
-      font-size: 12px;
-      line-height: 16px;
-      padding: 4px 10px;
+      font-size: 15px;
+      line-height: 20px;
+      padding: 5px 12px;
       border-bottom: 1px solid transparent;
       color: var(--ink-muted);
       transition: color 0.2s ease, border-color 0.2s ease;
@@ -1341,8 +1347,8 @@
       opacity: 1;
     }
 
-    .mosaic-title { font-size: 16px; line-height: 20px; }
-    .mosaic-loc { font-size: 11px; opacity: 0.82; }
+    .mosaic-title { font-size: 19px; line-height: 24px; }
+    .mosaic-loc { font-size: 15px; line-height: 20px; opacity: 0.92; }
 
     /* =====================================================================
        CHAPTER III: WEEKEND (HORIZONTAL STRIP + 3-COL GUEST INDEX)
@@ -1392,39 +1398,41 @@
 
     .edition-card-meta {
       display: grid;
-      grid-template-columns: 217px 1fr;
-      gap: 20px;
+      grid-template-columns: 1fr;
+      gap: 8px;
       align-items: start;
     }
 
-    .edition-roman { font-size: 13px; line-height: 16px; color: var(--ink); }
+    .edition-roman { font-size: 15.5px; line-height: 21px; color: var(--ink-muted); }
 
     .edition-info {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
 
-    .edition-title { font-size: 20px; line-height: 24px; }
-    .edition-desc { font-size: 14px; line-height: 18px; color: var(--ink); }
+    .edition-title { font-size: 22px; line-height: 28px; }
+    .edition-desc { font-size: 17px; line-height: 25px; color: var(--ink); }
 
     .weekend-ics-strip {
-      padding: 0 20px 14px;
+      padding: 0 20px 18px;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       flex-wrap: wrap;
-      gap: 12px;
-      font-size: 13px;
+      gap: 14px;
+      font-size: 15.5px;
+      line-height: 22px;
       color: var(--ink-muted);
     }
 
     .arrow-cta {
-      font-size: 14px;
+      font-size: 16px;
+      line-height: 22px;
       font-style: italic;
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 5px;
       align-self: flex-start;
       color: var(--ink);
       transition: opacity 0.25s ease;
@@ -1433,7 +1441,7 @@
     .arrow-cta .arr {
       display: inline-block;
       font-style: normal;
-      font-size: 11px;
+      font-size: 13px;
       transition: transform 0.28s var(--ease-out-expo);
     }
 
@@ -1445,21 +1453,21 @@
       padding: 16px 20px 60px;
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      column-gap: 20px;
+      column-gap: 24px;
     }
 
     .archive-row-card {
       border-top: 1px solid var(--line);
-      padding: 20px 0 38px;
+      padding: 22px 0 40px;
       display: grid;
-      grid-template-columns: 177px 1fr;
-      gap: 20px;
+      grid-template-columns: 148px 1fr;
+      gap: 18px;
       cursor: pointer;
     }
 
     .archive-thumb {
-      width: 177px;
-      height: 219px;
+      width: 148px;
+      height: 190px;
       overflow: hidden;
     }
 
@@ -1478,11 +1486,12 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      min-height: 219px;
+      min-height: 190px;
+      gap: 12px;
     }
 
-    .archive-cat { font-size: 14px; line-height: 18px; color: var(--ink); }
-    .archive-title { font-size: 20px; line-height: 24px; margin-top: 12px; }
+    .archive-cat { font-size: 15.5px; line-height: 21px; color: var(--ink-muted); }
+    .archive-title { font-size: 20px; line-height: 26px; margin-top: 8px; }
 
     /* =====================================================================
        CHAPTER IV: VILLA & STAY (50/50 SPLIT 4-QUADRANT DOSSIERS)
@@ -1518,7 +1527,7 @@
     }
 
     .interiors-right-dossiers {
-      padding: 164px 72px 80px;
+      padding: 132px 44px 80px;
       display: flex;
       flex-direction: column;
       gap: 48px;
@@ -1527,13 +1536,13 @@
     .dossier-box {
       border: 1px solid var(--line);
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1.25fr 0.75fr;
       grid-template-rows: auto auto;
       position: relative;
     }
 
     .dossier-q {
-      padding: 18px 20px;
+      padding: 20px 22px;
       position: relative;
       display: flex;
       flex-direction: column;
@@ -1542,7 +1551,7 @@
     .dossier-q-tl {
       border-right: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
-      min-height: 280px;
+      min-height: 300px;
       justify-content: space-between;
     }
 
@@ -1550,7 +1559,7 @@
       border-bottom: 1px solid var(--line);
       align-items: center;
       justify-content: center;
-      min-height: 280px;
+      min-height: 300px;
     }
 
     .dossier-q-bl {
@@ -1563,24 +1572,24 @@
     .dossier-q-br {
       align-items: flex-start;
       justify-content: flex-end;
-      gap: 10px;
+      gap: 12px;
       min-height: 220px;
-      font-size: 11px;
-      line-height: 15px;
-      color: var(--ink-muted);
+      font-size: 15px;
+      line-height: 21px;
+      color: var(--ink);
     }
 
-    .dossier-title { font-size: 20px; line-height: 24px; margin-bottom: 10px; color: var(--ink-strong); }
-    .dossier-desc { font-size: 12.5px; line-height: 16px; letter-spacing: -0.15px; }
+    .dossier-title { font-size: 22px; line-height: 28px; margin-bottom: 12px; color: var(--ink-strong); }
+    .dossier-desc { font-size: 16.5px; line-height: 24px; letter-spacing: 0; }
 
     .plus-toggle {
       position: absolute;
       top: 12px;
       left: 12px;
-      font-size: 14px;
+      font-size: 18px;
       line-height: 1;
-      width: 22px;
-      height: 22px;
+      width: 28px;
+      height: 28px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1601,7 +1610,7 @@
       display: grid;
       grid-template-rows: 0fr;
       transition: grid-template-rows 0.36s var(--ease-silk);
-      margin-top: 10px;
+      margin-top: 12px;
     }
 
     .dossier-box.expanded .dossier-specs {
@@ -1610,10 +1619,10 @@
 
     .dossier-specs-inner {
       overflow: hidden;
-      font-size: 11px;
-      line-height: 15px;
+      font-size: 15px;
+      line-height: 22px;
       color: var(--ink);
-      padding-top: 8px;
+      padding-top: 10px;
       border-top: 1px solid var(--line);
     }
 
@@ -1630,10 +1639,10 @@
     }
 
     .code-copy-inline {
-      padding: 6px 12px;
+      padding: 8px 14px;
       border: 1px solid var(--line-strong);
-      font-size: 11px;
-      letter-spacing: 0.04em;
+      font-size: 14px;
+      letter-spacing: 0.03em;
       color: var(--ink-strong);
       transition: background-color 0.2s ease, color 0.2s ease;
     }
@@ -1693,14 +1702,14 @@
 
     .site-footer {
       width: 100%;
-      padding: 0 20px 16px;
+      padding: 0 20px 20px;
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
       gap: 20px;
       align-items: end;
-      font-size: 12px;
-      line-height: 12px;
-      letter-spacing: -0.2px;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0;
     }
 
     body:not(.chapter-alt) .site-footer {
@@ -1779,9 +1788,9 @@
       position: fixed;
       top: 22px;
       right: 24px;
-      font-size: 12px;
-      letter-spacing: -0.1px;
-      padding: 6px 10px;
+      font-size: 15px;
+      letter-spacing: 0;
+      padding: 8px 14px;
       border: 1px solid var(--line);
       background: var(--bg);
       transition: background 0.25s ease;
@@ -1807,14 +1816,14 @@
     }
 
     .lightbox-caption {
-      font-size: 13px;
-      line-height: 18px;
+      font-size: 16px;
+      line-height: 23px;
       text-align: center;
       color: var(--ink);
     }
 
     .article-sheet {
-      max-width: 660px;
+      max-width: 720px;
       width: 100%;
       background: #FFFFFF;
       border: 1px solid var(--line);
@@ -1823,7 +1832,7 @@
       overflow-y: auto;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 18px;
     }
 
     .article-sheet img {
@@ -1835,14 +1844,14 @@
     .rsvp-toggle-group {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 10px;
       margin-top: 4px;
     }
 
     .rsvp-toggle-btn {
       border: 1px solid var(--line-strong);
-      padding: 9px 10px;
-      font-size: 13px;
+      padding: 12px 14px;
+      font-size: 16px;
       text-align: center;
       transition: background 0.2s ease, color 0.2s ease;
     }
@@ -1855,7 +1864,7 @@
     .contact-form {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
       margin-top: 4px;
     }
 
@@ -1864,9 +1873,10 @@
       background: transparent;
       border: none;
       border-bottom: 1px solid var(--line-strong);
-      padding: 8px 0;
+      padding: 10px 0;
       font-family: var(--font-serif);
-      font-size: 16px;
+      font-size: 18px;
+      line-height: 24px;
       color: var(--ink);
       outline: none;
     }
@@ -1878,22 +1888,23 @@
     .rsvp-checks {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px 16px;
-      font-size: 14px;
+      gap: 12px 18px;
+      font-size: 16px;
+      line-height: 23px;
     }
 
     .rsvp-checks label {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
       cursor: pointer;
     }
 
     .contact-submit {
       align-self: flex-start;
-      padding: 9px 18px;
+      padding: 11px 20px;
       border: 1px solid var(--line-strong);
-      font-size: 12px;
+      font-size: 14px;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       transition: background 0.25s ease, color 0.25s ease;
@@ -1906,11 +1917,13 @@
 
     .passes-card {
       border: 1px solid var(--line-strong);
-      padding: 22px;
+      padding: 24px;
       background: #FFFFFF;
       display: flex;
       flex-direction: column;
       gap: 12px;
+      font-size: 18px;
+      line-height: 26px;
     }
 
     /* =====================================================================
@@ -1945,29 +1958,29 @@
     }
 
     .wedding-footer-eyebrow {
-      font-size: 11px;
-      line-height: 14px;
-      letter-spacing: 0.14em;
+      font-size: 13px;
+      line-height: 18px;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: rgba(239, 230, 213, 0.66);
+      color: rgba(239, 230, 213, 0.78);
     }
 
     .wedding-footer-headline {
       font-family: 'Cormorant Garamond', var(--font-serif);
       font-weight: 400;
       font-style: italic;
-      font-size: clamp(28px, 3.6vw, 42px);
-      line-height: 1.16;
+      font-size: clamp(30px, 3.6vw, 44px);
+      line-height: 1.2;
       letter-spacing: -0.005em;
       color: #EFE6D5;
-      max-width: 680px;
+      max-width: 720px;
     }
 
     .wedding-footer-note {
-      font-size: 17px;
-      line-height: 25px;
-      color: rgba(239, 230, 213, 0.86);
-      max-width: 600px;
+      font-size: 19px;
+      line-height: 29px;
+      color: rgba(239, 230, 213, 0.9);
+      max-width: 640px;
     }
 
     .wedding-footer-details {
@@ -1984,7 +1997,7 @@
       padding: 26px 24px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
     }
 
     .wedding-footer-col + .wedding-footer-col {
@@ -1992,26 +2005,26 @@
     }
 
     .wedding-footer-col-label {
-      font-size: 10px;
-      line-height: 13px;
-      letter-spacing: 0.12em;
+      font-size: 12px;
+      line-height: 16px;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: rgba(239, 230, 213, 0.56);
+      color: rgba(239, 230, 213, 0.72);
       margin-bottom: 4px;
     }
 
     .wedding-footer-col p,
     .wedding-footer-col button,
     .wedding-footer-col a {
-      font-size: 14px;
-      line-height: 20px;
-      color: rgba(239, 230, 213, 0.9);
+      font-size: 16px;
+      line-height: 24px;
+      color: rgba(239, 230, 213, 0.94);
       text-align: left;
     }
 
     .wedding-footer-col em {
       font-style: italic;
-      color: rgba(239, 230, 213, 0.72);
+      color: rgba(239, 230, 213, 0.8);
     }
 
     .wedding-footer-link {
@@ -2036,19 +2049,19 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 14px;
-      font-size: 12px;
-      line-height: 16px;
-      letter-spacing: 0.04em;
-      color: rgba(239, 230, 213, 0.62);
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0.03em;
+      color: rgba(239, 230, 213, 0.76);
     }
 
     .wedding-footer-top-btn {
-      font-size: 11px;
-      letter-spacing: 0.1em;
+      font-size: 13px;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: #EFE6D5;
       border: 1px solid rgba(239, 230, 213, 0.34);
-      padding: 8px 16px;
+      padding: 9px 18px;
       transition: background 0.25s ease, color 0.25s ease;
     }
 
@@ -2086,9 +2099,9 @@
     }
 
     .rsvp-folio-eyebrow {
-      font-size: 11px;
-      line-height: 14px;
-      letter-spacing: 0.11em;
+      font-size: 13px;
+      line-height: 18px;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: var(--ink-muted);
     }
@@ -2096,18 +2109,18 @@
     .rsvp-folio-title {
       font-family: 'Cormorant Garamond', var(--font-serif);
       font-weight: 400;
-      font-size: clamp(26px, 2.7vw, 34px);
-      line-height: 1.12;
+      font-size: clamp(28px, 2.8vw, 36px);
+      line-height: 1.16;
       letter-spacing: 0.01em;
       color: var(--ink-strong);
     }
 
     .rsvp-folio-sub {
-      font-size: 16px;
-      line-height: 22px;
+      font-size: 18px;
+      line-height: 26px;
       font-style: italic;
       color: var(--ink);
-      max-width: 440px;
+      max-width: 480px;
     }
 
     .rsvp-field-row {
@@ -2118,9 +2131,9 @@
 
     .rsvp-field-label {
       display: block;
-      font-size: 10px;
-      line-height: 12px;
-      letter-spacing: 0.09em;
+      font-size: 13px;
+      line-height: 17px;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 4px;
@@ -2129,7 +2142,7 @@
     .rsvp-inline-form {
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 22px;
     }
 
     .rsvp-inline-form .rsvp-toggle-btn.selected {
@@ -2141,7 +2154,7 @@
     .rsvp-inline-events {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 18px;
       transition: opacity 0.25s ease;
     }
 
@@ -2174,16 +2187,16 @@
       background: #FAF9F6;
       display: flex;
       flex-direction: column;
-      gap: 11px;
-      font-size: 16px;
-      line-height: 22px;
+      gap: 12px;
+      font-size: 18px;
+      line-height: 26px;
     }
 
     .rsvp-inline-pass-head {
       display: flex;
       justify-content: space-between;
-      font-size: 11px;
-      letter-spacing: 0.08em;
+      font-size: 13px;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
       color: var(--ink-muted);
       border-bottom: 1px solid var(--line);
@@ -2203,16 +2216,42 @@
     }
 
     /* =====================================================================
-       RESPONSIVE BREAKPOINTS (<= 768px / 390px / 360px)
+       RESPONSIVE BREAKPOINTS (<= 1180px / <= 768px / 390px / 360px)
        ===================================================================== */
+    @media (max-width: 1180px) {
+      .archive-index {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .interiors-right-dossiers {
+        padding: 124px 28px 80px;
+      }
+
+      .dossier-box {
+        grid-template-columns: 1fr;
+      }
+
+      .dossier-q-tl,
+      .dossier-q-bl {
+        border-right: none;
+      }
+
+      .dossier-q-tl,
+      .dossier-q-tr,
+      .dossier-q-bl,
+      .dossier-q-br {
+        min-height: auto;
+      }
+    }
+
     @media (max-width: 768px) {
-      html { font-size: 18px; line-height: 21.6px; }
+      html { font-size: 19px; line-height: 26.6px; }
 
       #introCurtain::before { inset: 10px; }
       .welcome-names { font-size: clamp(32px, 8.6vw, 44px); }
       .welcome-amp { font-size: clamp(22px, 5.4vw, 30px); }
-      #introBioBox { margin-top: 16px; width: 310px; gap: 10px; }
-      #introBioText { font-size: 15px; line-height: 1.38; }
+      #introBioBox { margin-top: 16px; width: 330px; gap: 10px; }
+      #introBioText { font-size: 17px; line-height: 1.44; }
       .welcome-motifs { gap: 18px; }
       .welcome-motif { width: 32px; height: 32px; }
 
@@ -2308,17 +2347,22 @@
       }
 
       .col-margin-right {
-        max-width: 260px;
+        max-width: 340px;
+        width: 100%;
         margin: 28px auto 0;
+      }
+
+      .col-margin-right-offset {
+        margin-top: 28px;
       }
 
       .col-margin-left { display: none; }
 
       .lead-para,
       .body-para {
-        font-size: 18px;
-        line-height: 21.6px;
-        text-indent: 54px;
+        font-size: 19px;
+        line-height: 27px;
+        text-indent: 48px;
       }
 
       .body-para { text-indent: 0; }
@@ -2866,7 +2910,7 @@
         <div class="col-wide-6 reveal-on-scroll">
           <p class="lead-para">Gracias por acompañarnos en cada etapa desde nuestras primeras tardes en València hasta este día tan especial en Riba-roja de Túria. Qué ganas de alzar la copa con vosotros el viernes en la preboda y cerrar la pista el sábado de madrugada.</p>
         </div>
-        <div class="col-margin-right figure-frame reveal-on-scroll" style="margin-top:-140px;">
+        <div class="col-margin-right col-margin-right-offset figure-frame reveal-on-scroll">
           <img style="aspect-ratio:1/1;object-fit:cover;" src="https://www.gstatic.com/aistudio/starter-apps/assets/wedding-invite-template/prewed_stationery.jpg" alt="Invitación impresa en papel artesanal de algodón con sello de lacre" onclick="window.WeddingSite.openLightbox(this.src, 'Papelería artesanal en algodón &middot; Confirmar antes del 31 de agosto de 2027')" />
           <p class="margin-note" style="margin-top:10px;"><em>Folio IV:</em> <button class="inline-link" onclick="window.WeddingSite.openRsvp()">Confirma tu asistencia</button> o escríbenos a boda@diegoycarla.es.</p>
         </div>
@@ -3627,11 +3671,11 @@
 
     function openArticleReader(art) {
       articleSheetBody.innerHTML = `
-        <div style="font-size:12px;color:var(--ink-muted);">${art.cat} &middot; ${art.year}</div>
-        <h2 style="font-size:26px;line-height:30px;">${art.pub} ${art.title}</h2>
+        <div style="font-size:15px;color:var(--ink-muted);">${art.cat} &middot; ${art.year}</div>
+        <h2 style="font-size:28px;line-height:34px;">${art.pub} ${art.title}</h2>
         <img src="${DATA.imgs[art.key]}" alt="${art.title}" />
-        <p style="font-size:18px;line-height:24px;">${art.excerpt}</p>
-        <div style="display:flex;gap:14px;padding-top:8px;">
+        <p style="font-size:19.5px;line-height:28px;">${art.excerpt}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;padding-top:8px;">
           <button type="button" class="contact-submit" onclick="window.WeddingSite.openRsvp()">Responder RSVP</button>
           <button type="button" class="contact-submit" onclick="window.WeddingSite.downloadIcs()">Añadir al Calendario (.ICS)</button>
         </div>
@@ -3641,12 +3685,12 @@
 
     function openEditionReader(ed) {
       articleSheetBody.innerHTML = `
-        <div style="font-size:12px;color:var(--ink-muted);">${ed.roman}</div>
-        <h2 style="font-size:26px;line-height:30px;">${ed.title}</h2>
+        <div style="font-size:15px;color:var(--ink-muted);">${ed.roman}</div>
+        <h2 style="font-size:28px;line-height:34px;">${ed.title}</h2>
         <img src="${DATA.imgs[ed.key]}" alt="${ed.title}" />
-        <p style="font-size:18px;line-height:24px;">${ed.summary}</p>
-        <p style="font-size:15px;line-height:21px;color:var(--ink);">${ed.detail}</p>
-        <div style="display:flex;gap:12px;padding-top:6px;">
+        <p style="font-size:19.5px;line-height:28px;">${ed.summary}</p>
+        <p style="font-size:17.5px;line-height:26px;color:var(--ink);">${ed.detail}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;padding-top:6px;">
           <button type="button" class="contact-submit" onclick="window.WeddingSite.downloadIcs()">Exportar .ICS</button>
           <button type="button" class="contact-submit" onclick="window.WeddingSite.openRsvp()">Confirmar asistencia</button>
         </div>
@@ -3656,12 +3700,12 @@
 
     function openCinemaModal() {
       articleSheetBody.innerHTML = `
-        <div style="font-size:12px;color:var(--ink-muted);">Estudio en 8mm &middot; Masía del Túria</div>
-        <h2 style="font-size:24px;line-height:28px;">Luz de tarde sobre piedra caliza y naranjos</h2>
+        <div style="font-size:15px;color:var(--ink-muted);">Estudio en 8mm &middot; Masía del Túria</div>
+        <h2 style="font-size:26px;line-height:32px;">Luz de tarde sobre piedra caliza y naranjos</h2>
         <div style="background:#1C1611;display:flex;justify-content:center;padding:12px 0;">
           <canvas id="modalFilmCanvas" width="240" height="320" style="height:300px;width:auto;"></canvas>
         </div>
-        <p style="font-size:14px;line-height:20px;color:var(--ink-muted);">Estudio continuo en Super 8mm rodado en el naranjal y la pérgola de Riba-roja de Túria preparando nuestro fin de semana de octubre de 2027.</p>
+        <p style="font-size:16px;line-height:24px;color:var(--ink-muted);">Estudio continuo en Super 8mm rodado en el naranjal y la pérgola de Riba-roja de Túria preparando nuestro fin de semana de octubre de 2027.</p>
       `;
       modalFilmEl = document.getElementById('modalFilmCanvas');
       articleModal.classList.add('open');
@@ -3779,11 +3823,11 @@
               </div>
             </div>
 
-            <p id="inlineRsvpErr" style="font-size:13px;color:#8B3A2B;min-height:16px;"></p>
+            <p id="inlineRsvpErr" style="font-size:15.5px;color:#8B3A2B;min-height:20px;"></p>
 
             <div class="rsvp-inline-footer">
               <button class="contact-submit" type="submit">Confirmar y Generar Pase</button>
-              <button type="button" class="inline-editorial-btn" style="font-size:13px;" onclick="window.WeddingSite.downloadIcs()">Añadir fin de semana al calendario (.ics)</button>
+              <button type="button" class="inline-editorial-btn" style="font-size:15.5px;" onclick="window.WeddingSite.downloadIcs()">Añadir fin de semana al calendario (.ics)</button>
             </div>
           </form>
         `;
@@ -3873,9 +3917,9 @@
         const savedEvents = (prefill && Array.isArray(prefill.events)) ? prefill.events : [];
 
         articleSheetBody.innerHTML = `
-          <div style="font-size:12px;color:var(--ink-muted);">Riba-roja de Túria &middot; Confirmar antes del 31 de agosto de 2027</div>
-          <h2 style="font-size:26px;line-height:30px;">Confirmación de Asistencia &mdash; Diego y Carla</h2>
-          <p style="font-size:15px;line-height:21px;">Indicarnos a qué citas os apuntáis del 15 al 17 de octubre de 2027, si necesitáis autobús o tenéis alergias. Dudas en <strong>boda@diegoycarla.es</strong>.</p>
+          <div style="font-size:15px;color:var(--ink-muted);">Riba-roja de Túria &middot; Confirmar antes del 31 de agosto de 2027</div>
+          <h2 style="font-size:28px;line-height:34px;">Confirmación de Asistencia &mdash; Diego y Carla</h2>
+          <p style="font-size:17.5px;line-height:26px;">Indicarnos a qué citas os apuntáis del 15 al 17 de octubre de 2027, si necesitáis autobús o tenéis alergias. Dudas en <strong>boda@diegoycarla.es</strong>.</p>
           <form class="contact-form" id="weddingRsvpForm" novalidate>
             <input class="contact-input" id="rsvpName" type="text" required placeholder="Nombre(s) y Apellidos *" value="${escapeHtml(prefill ? prefill.name : '')}" />
             <input class="contact-input" id="rsvpEmail" type="email" required placeholder="Correo electrónico *" value="${escapeHtml(prefill ? prefill.email : '')}" />
@@ -3901,7 +3945,7 @@
               </select>
               <input class="contact-input" id="rsvpNote" type="text" placeholder="Bus desde València, alergias o canción para el DJ" value="${escapeHtml(prefill ? (prefill.note || '') : '')}" />
             </div>
-            <p id="rsvpErr" style="font-size:12px;color:#8B3A2B;min-height:14px;"></p>
+            <p id="rsvpErr" style="font-size:15px;color:#8B3A2B;min-height:18px;"></p>
             <button class="contact-submit" type="submit">Confirmar y Generar Pase</button>
           </form>
         `;
@@ -3947,10 +3991,10 @@
       function renderConfirmedPass(rec) {
         const partyLabel = rec.guests ? ` (${escapeHtml(rec.guests)})` : '';
         articleSheetBody.innerHTML = `
-          <div style="font-size:12px;color:var(--ink-muted);">Masía del Túria &middot; Pase de Invitado Confirmado</div>
-          <h2 style="font-size:26px;line-height:30px;">${rec.choice === 'accept' ? '¡Qué alegría celebrarlo juntos!' : 'Os tendremos muy presentes'}</h2>
+          <div style="font-size:15px;color:var(--ink-muted);">Masía del Túria &middot; Pase de Invitado Confirmado</div>
+          <h2 style="font-size:28px;line-height:34px;">${rec.choice === 'accept' ? '¡Qué alegría celebrarlo juntos!' : 'Os tendremos muy presentes'}</h2>
           <div class="passes-card" id="sealedPassCard">
-            <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--ink-muted);border-bottom:1px solid var(--line);padding-bottom:8px;">
+            <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--ink-muted);border-bottom:1px solid var(--line);padding-bottom:8px;">
               <span>PASE #DC-2027</span>
               <span>16 &middot; X &middot; 2027</span>
             </div>
